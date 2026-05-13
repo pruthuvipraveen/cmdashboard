@@ -1,0 +1,26 @@
+============================================================
+📅 CONTENT PROCESSING WORKFLOW (Batch: max 1 posts)
+   ⚡ Text-only mode (images skipped)
+Started: 2026-03-24 09:04:40
+============================================================
+
+📊 Found 63 unprocessed posts
+   ⚡ Batch mode: Processing 1 of 63 posts
+
+📝 Processing Post #58...
+   🔄 Trying OpenClaw gateway...
+   🔄 Trying OpenClaw gateway...
+   ⚠️ OpenClaw gateway failed: HTTP Error 404: Not Found
+   🔄 Trying OpenAI GPT-4o...
+   📝 Rewritten (GPT-4o): 1338 → 587 words
+   🗑️ Deleted row 59 from Content Queue
+   ✅ Saved to output sheet (Text-only mode - no image)
+
+📅 Batch Processing Complete
+
+✅ Processed: 1 posts (batch limit: 1)
+🖼️ Images: SKIPPED (text-only mode to save costs)
+🗑️ Rows deleted from Content Queue immediately after processing
+📋 Ready for posting: Check 'The Triple Thread - Ready to Post'
+
+⏰ Next batch in 2 hours (continuous processing)

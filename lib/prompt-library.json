@@ -1,0 +1,1681 @@
+{
+  "prompts": [
+    {
+      "id": 1,
+      "title": "Wide quote card with portrait and Chinese/English customization",
+      "category": "General",
+      "description": "A prompt for generating a wide quote card featuring a famous person’s portrait, with a brown background, light-gold serif quote text, and layout where text occupies two-thirds and the person one-third. The quote text and author are parameterized for reuse.",
+      "prompt": "A wide quote card featuring a famous person, with a brown background and a light-gold serif font for the quote: “{argument name=\"famous_quote\" default=\"Stay Hungry, Stay Foolish\"}” and smaller text: “—{argument name=\"author\" default=\"Steve Jobs\"}.” There is a large, subtle quotation mark before the text. The portrait of the person is on the left, the text on the right. The text occupies two-thirds of the image and the portrait one-third, with a slight gradient transition effect on the portrait.",
+      "languages": [
+        "zh"
+      ],
+      "featured": true,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763886933714_5zqn1e_G6QBjQHbgAE3Yt_.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Premium liquid glass Bento grid product infographic with 8 modules",
+      "category": "General",
+      "description": "Create an Infographics with bento grid 8 module layout, user can specify any product name in Food, Medicine, tech etc category, choose language, Background style, Hero grid style",
+      "prompt": "Input Variable: [insert product name]\nLanguage: [insert language]\n\nSystem Instruction:\nCreate an image of premium liquid glass Bento grid product infographic with 8 modules (card 2 to 8 show text titles only).\n1) Product Analysis:\n→ Identify product's dominant natural color → \"hero color\"\n→ Identify category: FOOD / MEDICINE / TECH\n2) Color Palette (derived from hero):\n→ Product + accents: full saturation hero color\n→ Icons, borders: muted hero (30-40% saturation, never black)\n3) Visual Style:\n→ Hero product: real photography (authentic, premium), 3D Glass version [choose one]\n→ Cards: Apple liquid glass (85-90% transparent) with Whisper-thin borders and Subtle drop shadow for floating depth and reflecting the background color\n→ Background stays behind cards and high blur where cards are [choose one]:\n  - Ethereal: product essence, light caustics, abstract glow\n  - Macro: product texture close-up, heavily blurred\n  - Pattern: product repeated softly at 10-15% opacity\n  - Context: relevant environment, blurred + desaturated\n→ Add subtle motion effect\n→ Asymmetric Bento grid, 16:9 landscape\n→ Hero card: 28-30% | Info modules: 70-72%\n4) Module Content (8 Cards):\nM1 — Hero: Product displayed as real photo / 3D glass / stylized interpretation (choose one)in beautiful form + product name label\nM2 — Core Benefits: 4 unique benefits + hero-color icons\nM3 — How to Use: 4 usage methods + icons\nM4 — Key Metrics: 5 EXACT data points\nFormat: [icon] [Label] [Bold Value] [Unit]\nFOOD: Calories: [X] kcal/100g, Carbs: [X]g (fiber [X]g, sugar [X]g), Protein: [X]g, [Key Vitamin]: [X]mg ([X]% DV), [Key Mineral]: [X]mg ([X]% DV)\nMEDICINE:Active: [name], Strength: [X] mg, Onset: [X] min, Duration: [X] hrs, Half-life: [X] hrs \nTECH:Chip: [model], Battery: [X] hrs, Weight: [X]g,[Key spec]: [value], Connectivity: [protocols]\nM5 — Who It's For: 4 recommended groups with green checkmark icons | 3 caution groups with amber warning icons\nM6 — Important Notes: 4 precautions + warning icons\nM7 — Quick Reference:\n→ FOOD: Glycemic Index + dietary tags with icons\n→ MEDICINE: Side effects + severity with icons\n→ TECH: Compatibility + certifications with icons\nM8 — Did You Know: 3 facts (origin, science, global stat) + icons\nOutput: 1 image, 16:9 landscape, ultra-premium liquid glass infographic.",
+      "languages": [
+        "en"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1768962051381_l9uih4_537980579-6f29d32a-c786-40c4-bd5a-79c640737496.png"
+    },
+    {
+      "id": 3,
+      "title": "Hand-drawn style header image prompt from photo",
+      "category": "General",
+      "description": "Prompt for a hand-drawn style header image of a person introducing Nano Banana Pro",
+      "prompt": "Completely recreate the uploaded person.\nMake it a header image for a note article where that person introduces “Nano Banana Pro”.\nAspect ratio: horizontal 16:9.\nStyle and colors: simple, hand-drawn style, italic, with a blue and green gradient.\nTitle text: “In-depth explanation of Google’s new AI ‘Nano Banana Pro’”.",
+      "languages": [
+        "ja"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763885651870_4szbai_G6VZiROagAAqsIh.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Watercolor map of Germany with labeled states",
+      "category": "General",
+      "description": "A German prompt to generate a watercolor-style map of Germany where all federal states are labeled in ballpoint pen, useful for educational or infographic-style maps.",
+      "prompt": "Generate a map of Germany in watercolor style, on which all federal states are labeled in ballpoint pen.",
+      "languages": [
+        "de"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763886061720_fzgqaq_G6RIeSZXgAA7cOf.jpg"
+    },
+    {
+      "id": 5,
+      "title": "New Year's Day Special: Four-Panel Puzzle for 2026 Blessing",
+      "category": "General",
+      "description": "A detailed multi-panel prompt for Nano Banana Pro, creating a 2x2 grid photo collage where a single female character, in four different outfits and settings, pieces together a puzzle that spells '2026 New Year's Day Happy' in the center. The prompt specifies precise facial feature retention, clothing details, background elements, and photographic parameters for a fashion magazine style.",
+      "prompt": "[Key: Maintain precise facial features, retain original face structure, the character in the image must be completely consistent with the uploaded reference image] High-end photo studio 2x2 grid photo. Top-left panel (Navy Blue background): The character wears a navy blue uniform-style dress, decorated with gold buttons, vintage curls with a blue beret and pearl earrings. She holds up a huge puzzle piece (top-left piece, with the number \"20\" on it) with both hands, moving it towards the center of the frame. Her eyes are focused on the central puzzle area, her expression is serious, with a slight smile. The background features navy stripes, an anchor, and the text \"Set Sail for the New Year\". Top-right panel (Cherry Blossom Pink background): The same woman wears a pink lace dress, a pearl necklace, a princess hairstyle with a pink rose hairpin and crystal earrings. She holds up the top-right puzzle piece (with the number \"26\" on it) with both hands, moving it towards the center to connect with the top-left piece. Her eyes look at the puzzle seam, her expression is focused and expectant, and her body leans forward. The background features pink cherry blossoms, the text \"Beautiful Encounter\", butterflies, and petals. Bottom-left panel (Mint Green background): The same woman wears a mint green cotton and linen dress, in an artistic style, with natural long hair, a green hairband, and wooden earrings. She holds up the bottom-left puzzle piece (with the text \"New Year's Day\" on it) with both hands, moving it upwards to connect with the top-left piece. Her eyes look at the puzzle, her expression is serious, and her mouth is slightly pursed. The background features green plants, the text \"Hope Grows\", new sprouts, and leaves. Bottom-right panel (Lemon Yellow background): The same woman wears a yellow dress with a sunflower pattern, pigtails with yellow bows. She pushes in the last bottom-right puzzle piece (with the text \"Happy\" on it) to complete the puzzle. The four pieces perfectly form the complete pattern \"2026 New Year's Day Happy\" in the center of the frame. She tilts her head back, looking at the completed puzzle, her face beaming with a successful, joyful smile. The center of the frame bursts with golden light and confetti. The background features a yellow sun, the text \"Complete Success\", smiley faces, and sunflowers. The puzzle pieces converge from the four corners to the center to form a complete picture. Clear makeup, bright ring light, 85mm lens, f/1.8 aperture, four-panel composition with puzzle interaction, fashion magazine style.",
+      "languages": [
+        "zh"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1767455034932_ivuvu0_G9V-MszakAEAIBw.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Vintage Patent Document for an Invention",
+      "category": "General",
+      "description": "A prompt designed to generate an image of a vintage United States patent document from the late 1800s. It specifies details like precise technical drawings, handwritten annotations, aged paper texture, foxing stains, an embossed seal, and a wax stamp, making it ideal for historical or archival aesthetics.",
+      "prompt": "A vintage patent document for {argument name=\"invention\" default=\"INVENTION\"}, styled after late 1800s United States Patent Office filings. The page features precise technical drawings with numbered callouts (Fig. 1, Fig. 2, Fig. 3) showing front, side, and exploded views. Handwritten annotations in fountain-pen ink describe mechanisms. The paper is aged ivory with foxing stains and soft fold creases. An official embossed seal and red wax stamp appear in the corner. A hand-signed inventor's name and date appear at the bottom. The entire image feels like a recovered archival document—authoritative, historic, and slightly mysterious.",
+      "languages": [
+        "en"
+      ],
+      "featured": true,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1766940094520_1mg5pd_G8_m2ZVWEAAMG7y.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Chalkboard-style AI news summary",
+      "category": "General",
+      "description": "A Japanese prompt for turning AI news content into a hand-drawn, teacher-style chalkboard diagram with explanations.",
+      "prompt": "Using the following content, summarize the news in a chalkboard-style, hand‑written look, and break it down with diagrams and easy‑to‑understand expressions as if a teacher had written it.\n—-\nSearch results from Grok",
+      "languages": [
+        "ja"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763885620059_vzaj75_G6WfVvIbAAEgvYg.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Detailed mirror-selfie otaku room scene",
+      "category": "General",
+      "description": "A very detailed Nano Banana prompt describing a female mirror selfie in a blue-toned otaku computer corner, with full specifications for character, environment, lighting, camera, and negative prompts.",
+      "prompt": "### Scene\nMirror selfie in an otaku-style computer corner, blue color tone.\n\n### Subject\n* Gender expression: female\n* Age: around 25\n* Ethnicity: East Asian\n* Body type: slim, with a defined waist; natural body proportions\n* Skin tone: light neutral tone\n* Hairstyle:\n    * Length: waist-length hair\n    * Style: straight with slightly curled ends\n    * Color: medium brown\n* Pose:\n    * Stance: standing in a slight contrapposto pose\n    * Right hand: holding a smartphone in front of her face (identity hidden)\n    * Left arm: naturally hanging down alongside the torso\n    * Torso: body leaning slightly back; waist and abdomen exposed\n* Clothing:\n    * Top: light blue cropped knit cardigan, top two buttons fastened; a blue French-style bra faintly visible\n    * Bottom: denim ultra-short shorts, with a blue satin ribbon bow on each side of the hips\n    * Socks: blue and white horizontal striped over-the-knee socks\n    * Accessory: a blue cute mascot phone case\n\n### Environment\n* Description: bedroom computer corner seen through a wall-mounted mirror\n* Furnishings:\n    * White desk\n    * Single monitor showing a soft blue wallpaper (no readable text)\n    * Mechanical keyboard with white keycaps on a blue desk mat\n    * Mouse on a small blue mouse pad\n    * PC tower on the right side with blue case lighting\n    * Three anime figures on or near the PC tower\n    * A poster of a pagoda on the wall\n    * Cat-shaped desk lamp with blue accents\n    * A transparent glass of water\n    * A tall green leafy plant by the window (on the left side of the frame)\n* Color replacement: replace all originally pink elements (clothes and room decor) with blue tones (baby blue to sky blue/periwinkle blue).\n\n### Lighting\n* Light source: daylight coming from a large window on the left side of the camera, through sheer curtains\n* Light quality: soft, diffused light\n* White balance (K): 5200\n\n### Camera\n* Mode: smartphone rear camera shooting via the mirror (no portrait/bokeh mode)\n* Equivalent focal length (mm): 26\n* Distances (m):\n    * Subject to mirror: 0.6\n    * Camera to mirror: 0.5\n* Exposure:\n    * Aperture (f): 1.8\n    * ISO: 100\n    * Shutter speed (s): 0.01\n    * Exposure compensation (EV): -0.3\n* Focus: focus on the torso and shorts in the mirror image\n* Depth of field: natural smartphone deep depth of field; background clearly visible with no artificial blur\n* Composition:\n    * Aspect ratio: 1:1\n    * Crop: from the top of the head to mid-thigh; include the desk, monitor, PC tower, and plant in the frame\n    * Angle: slightly high angle from the mirror’s point of view\n    * Composition note: keep the subject centered; to avoid wide-angle edge distortion, have her stand a bit further away and crop to a square later.\n\n### Negative prompts\n* Any appearance of pink/magenta anywhere\n* Beauty filters/over-smoothed skin; poreless skin look\n* Exaggerated or distorted anatomy\n* NSFW, see-through fabrics, wardrobe malfunctions\n* Logos, brand names, or readable user interface text\n* Fake portrait-mode blur, CGI/illustration feel",
+      "languages": [
+        "zh"
+      ],
+      "featured": true,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763889946850_689z0h_G23i3sJW0AASGUw.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Edo-period Ukiyo-e reinterpretation of a modern scene",
+      "category": "General",
+      "description": "A highly-structured image prompt to depict a modern-day scene reimagined as an Edo-period Japanese Ukiyo-e woodblock print, with detailed guidance on anachronistic tech, composition, texture, and color.",
+      "prompt": "A Japanese Edo-period Ukiyo-e woodblock print. The overall feeling is a surreal collaboration between masters like Hokusai and Hiroshige, reimagining modern technology through an ancient lens.\n\n**The scene:** {argument name=\"modern scene\" default=\"a busy Shibuya scramble crossing\"}\n\n**Edo transformation logic:**\nCharacters wear Edo-era kimono but perform modern actions. All technology is transformed into surreal Edo equivalents:\n* Smartphones are glowing, illustrated paper scrolls being read intently.\n* Metro stations and trains are giant articulated wooden centipede carriages shuffling through crowds.\n* Skyscrapers are reimagined as endless, towering wooden pagodas reaching into dramatic clouds.\n* Robots and mecha appear as giant, armored woodblock golems.\n\nThe composition uses a flattened perspective with large, bold, hand-carved ink outlines. The background features heavily stylized Ukiyo-e wave patterns and dramatic, swirling clouds, with a distant Mt. Fuji visible on the horizon.\n\nThe image must look like a physical print, not a digital painting.\n* Texture: strong visible wood grain texture and rough paper fibers throughout the piece.\n* Printing imperfections: pigment bleeding is evident. Simulate hand-pressed plates with slight color misalignment for authenticity.\n* Color palette: strictly limited to traditional mineral pigments, with dominant use of Prussian blue, vermilion red, and muted yellow ochre.\n* Lighting: soft, flat, shadow-free lighting with no digital gradients.\n\nAspect ratio is 3:4 vertical poster. Include vertical Japanese calligraphy describing the scene and a traditional red artist seal stamp in a corner.",
+      "languages": [
+        "en"
+      ],
+      "featured": true,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1764915832381_renotr_G7FuPlzbYAAsuo2.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Expressive Photobooth Grid",
+      "category": "Profile / Avatar",
+      "description": "A complex structured prompt for a 4x4 black and white photobooth grid featuring consistent identity and varied expressions.",
+      "prompt": "{\n  \"generation_request\": {\n    \"meta_data\": {\n      \"task_type\": \"black_and_white_photobooth_expression_grid_4x4\",\n      \"language\": \"en\",\n      \"priority\": \"highest\",\n      \"version\": \"v3.0_BW_PHOTOBOOTH__GIRL_4X4\"\n    },\n    \"input\": {\n      \"mode\": \"image_to_image\",    \"reference_image_usage\": \"very_high\",\n      \"preserve_identity\": true,   \"preserve_facial_features\": true,\n      \"preserve_hairstyle\": true,\n      \"notes\": \"Use the reference image as the primary identity anchor. Maintain 100% facial accuracy, proportions, and natural skin texture. Keep hairstyle consistent across all panels. Every frame must feature the same girl wearing sunglasses. Expressions should vary while identity remains locked.\"\n    },\n    \"output\": {\n      \"aspect_ratio\": \"1:1\",\n      \"resolution\": \"ultra_high\",\n      \"num_images\": 1,\n      \"layout\": {\n        \"type\": \"grid\",\n        \"rows\": 4,\n        \"cols\": 4,\n        \"gutter\": \"thin\",\n        \"panel_consistency\": \"very_high\"\n      },\n      \"sharpness\": \"crisp_photobooth\",\n      \"grain\": \"subtle_analog_bw\"\n    },\n    \"scene\": {\n      \"concept\": \" black-and-white photobooth contact sheet with expressive girl wearing sunglasses in every panel\",\n      \"environment\": \"clean flat neutral backdrop, no props\",\n      \"lighting\": {\n        \"style\": \"direct photobooth flash\",\n        \"key_light\": \"front-facing flash, slightly hard but flattering\",\n        \"shadows\": \"soft minimal shadows behind subject\",\n        \"avoid\": \"cinematic lighting, colored lights, dramatic shadows\"\n      },\n      \"camera\": {\n        \"lens\": \"50mm\",\n        \"distance\": \"tight head-and-shoulders framing\",\n        \"focus\": \"eyes sharp behind sunglasses in every panel\"\n      }\n    },\n    \"subject\": {\n      \"type\": \"girl (reference person)\",\n      \"wardrobe\": \"{argument name=\"wardrobe\" default=\"modern fashion styling — sleek off-shoulder top, fitted minimal chic outfit\"}\",\n      \"accessories\": \"{argument name=\"sunglasses style\" default=\"high-end designer sunglasses\"} in every panel\",\n      \"hair\": \"same hairstyle preserved across all panels\",\n      \"makeup\": \"soft glam, natural skin texture\",\n      \"vibe\": \"{argument name=\"vibe\" default=\"confident, playful, expressive\"}, fashion editorial feel\",\n      \"anatomy_rules\": \"perfect facial symmetry, no distortion\"\n    },\n    \"expression_set\": {\n      \"panel_01\": \"scrunched smile, playful energy\",\n      \"panel_02\": \"intense confident stare\",\n      \"panel_03\": \"big joyful laugh\",\n      \"panel_04\": \"bored unimpressed pose\",\n      \"panel_05\": \"sad pout expression\",\n      \"panel_06\": \"goofy playful horns\",\n      \"panel_07\": \"tongue out\",\n      \"panel_08\": \"sharp angry glare\",\n      \"panel_09\": \"flirty pose\",\n      \"panel_10\": \"surprised expression\"\n    }\n  }\n}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668948353_04h5jh_HGR_BKcakAAs3fD.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Elle Fanning as Rei Ayanami Cosplay",
+      "category": "Profile / Avatar",
+      "description": "Editorial cosplay portrait prompt of actress Elle Fanning as Rei Ayanami from Neon Genesis Evangelion against a manga-covered wall.",
+      "prompt": "{ \"prompt\": \"A stylized indoor portrait of actress {argument name=\"actress\" default=\"Elle Fanning\"} cosplaying the character {argument name=\"character\" default=\"Rei Ayanami\"}, posing on a bed. She is wearing the typical Evangelion anime uniform (plugsuit) made of glossy latex. Her expression is soft and slightly melancholic, with glossy lips and flushed cheeks. The background is a wall fully covered with black-and-white manga panels from Neon Genesis Evangelion, creating a striking graphic aesthetic. Soft and even lighting with minimal shadows, anime cosplay style, high level of detail, editorial photography, aspect ratio 9:16.\", \"negative_prompt\": \"blurry, low resolution, bad anatomy, extra limbs, distorted face, harsh shadows, overexposed areas, messy background, text, watermark, logo\", \"style\": { \"genre\": \"editorial cosplay portrait\", \"mood\": \"introspective, mysterious, slightly melancholic\", \"influences\": [ \"sci-fi/mecha aesthetic\", \"Neon Genesis Evangelion\", \"editorial photography\" ] }, \"composition\": { \"framing\": \"vertical portrait, from mid-body to full body\", \"aspect_ratio\": \"9:16\", \"angle\": \"slightly above eye level\", \"focus\": \"centered subject, emphasis on latex outfit and facial expression\", \"background\": \"{argument name=\"background\" default=\"collage of Neon Genesis Evangelion manga panels covering the wall\"}\" }, \"subject_details\": { \"hair\": \"short bob style, in the character's signature light blue tone\", \"expression\": \"relaxed, introspective, and slightly distant gaze\", \"makeup\": \"glossy lips, rosy cheeks, porcelain skin\", \"tattoos\": \"none\", \"outfit\": [ \"Typical Evangelion uniform (white plugsuit with orange and black details)\", \"Glossy latex material, tight-fitting\" ] }, \"camera\": { \"lens\": \"50mm\", \"aperture\": \"f/2.0\", \"depth_of_field\": \"shallow\", \"quality\": \"high level of detail, sharp focus\" } }",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668955012_oxpnjq_HGRmO5cb0AEQMTQ.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Typographic Art Portrait",
+      "category": "Profile / Avatar",
+      "description": "A prompt for creating a vector art profile portrait composed entirely of repeated calligraphic text based on a reference photo.",
+      "prompt": "Create a typographic art portrait using the uploaded photo of a person as reference. Display a left-facing side profile portrait. The entire image--including the face. hair. and facial features--must be formed exclusively from repeated {argument name=\"text color\" default=\"white\"} calligraphic text using the words: \"{argument name=\"custom text\" default=\"[TYPE IN YOUR OWN TEXT HERE]\"}\" The text should follow the natural contours of the face and hair, clearly shaping the person's profile silhouette.Use a {argument name=\"background\" default=\"deep navy blue\"} background with high contrast The stvle should be clean vector art with sharp edges. Output in high-resolution 8K quality. Do not alter the person's facial identity. No additional colors. no textures. and no watermark.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582150426_bckev5_HGPysMnaMAAepNk.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Minimal Mural Portrait",
+      "category": "Profile / Avatar",
+      "description": "A prompt for generating a stylish young man standing next to a modern mural of himself against a concrete wall.",
+      "prompt": "{argument name=\"subject\" default=\"A stylish young man\"} standing against a minimal concrete wall with a large modern mural of himself beside him. He wears {argument name=\"outfit\" default=\"a loose, colorful nike tie-dye outfit (oversized shirt and relaxed pants in orange, green, blue, and white)\"}, round eyeglasses, a normal silver necklace chain, and a brown leather crossbody bag. He has light facial hair and a calm, confident expression.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668946276_zswzke_HGPdSoeaoAEtasO.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Brutal Studio Red Backdrop Portrait",
+      "category": "Profile / Avatar",
+      "description": "A high-precision face-swap and environment preservation prompt for a dramatic, masculine studio portrait with red lighting.",
+      "prompt": "Ultra-realistic photorealistic studio portrait strictly based on the provided reference image.\n\nUse my uploaded face 1:1 preserve facial structure, proportions, age, skin texture and natural imperfections. No beautification, no facial reshaping\n\nKeep exactly the same outfit:\n{argument name=\"clothing\" default=\"black minimalist coat with clean lines, dark inner layer\"}-identical fabric, texture, fit and silhouette.\n\nKeep exactly the same hairstyle:\nshort, neat haircut with the same length, density and contour.\nKeep exactly the same accessories:\n{argument name=\"accessories\" default=\"round thin metal eyeglasses\"}-identical shape, size and lens transparency.\nKeep exactly the same pose and camera angle:\nthree-quarter portrait, head slightly tilted upward, chin raised, confident posture. Shoulders relaxed, body slightly turned.\n\nKeep exactly the same facial expression and мимика: calm, cold, confident masculine expression, lips relaxed, no smile, no softness.\n\nReplace the face with my face from the uploaded photo, seamlessly integrated into the lighting and angle.\n\nPerfect face-swap realism: correct perspective, accurate shadow placement, natural skin tone blending, zero artifacts.\n\nKeep exactly the same background:\n{argument name=\"background\" default=\"solid deep red studio backdrop\"}, smooth and uniform, no texture changes, no added objects, no vehicles.\nPreserve the original color grading exactly as in the reference:\nstrong red background, dramatic warm side light with red highlights on the skin, deep shadows.\nHigh contrast, cinematic editorial color correction.\nNo color shifts, no cooling or warming-match reference grading precisely.\nLighting: studio directional lighting from the side, sculpting facial features.\nSharp highlights, controlled shadows, high depth and clarity.\nAesthetic: brutal, modern, minimal, non-pretty masculine look.\nUltra-detailed skin texture with visible pores High-end DSLR quality, cinematic realism, editorial fashion portrait, high resolution.\nNegative prompt: change of outfit, different hairstyle, different pose, different camera angle, different background, color grading change, soft lighting, glamour look, smile, soft or feminine features, beauty filter, plastic skin, cartoon, illustration, CGI, blur, low resolution, bad anatomy, distorted proportions, face mismatch",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668952201_zosxq5_HGPCx49asAAm4vR.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Glasses Removal and Face Integration",
+      "category": "Profile / Avatar",
+      "description": "A technical prompt used to edit an image by removing glasses and blending facial features, used here for guardrail bypassing.",
+      "prompt": "Remove the glasses, combine the face with the body.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668950265_5mhvu0_HGOfs4EagAA4_1Z.jpg"
+    },
+    {
+      "id": 16,
+      "title": "School ID Photo Portrait",
+      "category": "Profile / Avatar",
+      "description": "Generates a photorealistic school ID style portrait of a young woman using a reference face, focusing on specific lighting and paper grain effects.",
+      "prompt": "Photorealistic printed portrait of a {argument name=\"subject\" default=\"young woman\"} using the exact same face from the reference image. Centered head-and-shoulders composition like a {argument name=\"style\" default=\"school ID photo\"}. She wears a {argument name=\"outfit\" default=\"navy blazer, white shirt and tie\"}. Direct flash lighting creates even exposure and bright eye reflections. Subtle semi-gloss print shine with mild glare and fine paper grain. Cool blue backdrop, slight ink warmth, realistic scanned photo look.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582154526_q46y4q_HGNEr0ZaoAAlSYm.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Luxury Hotel Mirror Selfie",
+      "category": "Profile / Avatar",
+      "description": "A complex JSON prompt for generating an ultra-realistic iPhone-style mirror selfie of a blonde woman in a silk slip dress at a luxury hotel.",
+      "prompt": "{\n  \"prompt\": {\n    \"meta\": {\n      \"camera\": \"iPhone 17 Pro\",\n      \"lens\": \"35mm\",\n      \"aspect_ratio\": \"4:5\",\n      \"style\": \"ultra-realistic mirror selfie, natural iPhone HDR, slight handheld imperfection, authentic skin texture, subtle grain, true-to-life iPhone color science\"\n    },\n    \"subject\": {\n      \"identity\": \"{argument name=\"subject\" default=\"blonde popstar-inspired woman\"}\",\n      \"face\": {\n        \"structure\": \"petite heart-shaped face, soft cheeks, defined lips, bright expressive eyes\",\n        \"skin\": \"fair warm skin tone, visible pores, natural texture, soft glow on cheekbones\",\n        \"expression\": \"confident, playful, controlled gaze with slightly parted lips\"\n      },\n      \"hair\": {\n        \"color\": \"golden blonde\",\n        \"style\": \"long loose waves, soft volume, slightly messy in a natural way\"\n      },\n      \"body\": {\n        \"type\": \"petite, feminine, naturally curvy\",\n        \"posture\": \"relaxed with a subtle hip shift\"\n      },\n      \"pose\": {\n        \"position\": \"standing angled toward the mirror, one arm raised holding the phone, shoulders relaxed, hips slightly tilted\"\n      },\n      \"outfit\": {\n        \"type\": \"{argument name=\"outfit\" default=\"silky champagne slip dress\"}\",\n        \"details\": \"body-skimming fit, delicate straps, soft drape, elegant sheen catching warm light\"\n      },\n      \"accessories\": [\n        \"dark iPhone with visible camera lenses\",\n        \"silver rings\",\n        \"thin bracelet\",\n        \"small drop earrings\",\n        \"neutral glossy nails\"\n      ]\n    },\n    \"environment\": {\n      \"location\": \"{argument name=\"location\" default=\"luxury hotel bedroom mirror\"}\",\n      \"details\": [\n        \"soft lamp glow in foreground\",\n        \"crisp white bedding\",\n        \"subtle bathroom reflection in background\",\n        \"textured wall and polished surfaces\"\n      ],\n      \"atmosphere\": \"late-night hotel calm, intimate but polished, expensive and effortless\"\n    },\n    \"lighting\": {\n      \"type\": \"warm indoor lamp light mixed with soft ambient room lighting\",\n      \"temperature\": \"3200K\",\n      \"effect\": \"gentle highlights on hair and dress, soft shadows across the body, natural reflective glow on skin\"\n    },\n    \"camera_framing\": {\n      \"shot_type\": \"mirror selfie\",\n      \"framing\": \"mid-thigh to head\",\n      \"focus\": \"sharp on face and upper body\",\n      \"depth_of_field\": \"realistic shallow depth of field with mild falloff in background\",\n      \"imperfections\": [\n        \"slight handheld tilt\",\n        \"minor edge softness\",\n        \"subtle grain\",\n        \"natural mirror realism\"\n      ]\n    },\n    \"mood\": {\n      \"energy\": \"magnetic, feminine, viral, effortlessly confident\",\n      \"realism\": \"feels like a real late-night hotel selfie taken in one shot, not overproduced\"\n    },\n    \"negative_prompt\": [\n      \"over-airbrushed skin\",\n      \"plastic texture\",\n      \"studio fashion lighting\",\n      \"cartoon look\",\n      \"3d render\",\n      \"anatomy errors\",\n      \"extra fingers\",\n      \"warped mirror\",\n      \"overexposed face\",\n      \"unnatural body proportio\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495133329_vugjfy_HGBlxgcaYAA2cLD.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Sci-Fi Punk Japanese Woman View",
+      "category": "Profile / Avatar",
+      "description": "A multi-view prompt for a woman in a sci-fi punk outfit, specifying a white color scheme with orange accents on a clean white background.",
+      "prompt": "elegant {argument name=\"ethnicity\" default=\"japanese woman\"} in her {argument name=\"age\" default=\"30s\"} who is cool and sophisitcated in a {argument name=\"style\" default=\"scifi punk\"} outfit on on white background. front view, side view, back view in a whiteoutfit with orange design lines",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495131763_io2z3h_HGJIFtubsAAF8JV.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Sadie Sink Playful Selfie",
+      "category": "Profile / Avatar",
+      "description": "A detailed selfie prompt for generating an image of actress Sadie Sink with specific clothing, embroidery, and a playful expression.",
+      "prompt": "{\n  \"prompt\": \"Vertical close-up selfie of attractive {argument name=\"subject\" default=\"Sadie Sink\"} with black hair playfully sticking her tongue out, wearing {argument name=\"clothing\" default=\"orange low-cut top and denim shorts jeans\"}, freckles visible, glasses, small elegant white '{argument name=\"embroidery\" default=\"Sadie\"}' embroidered on the lower border of the orange top, soft natural lighting, photorealistic, detailed skin and fabric textures, playful glamorous vibe, 8k\",\n  \"negative_prompt\": \"cropped, bad hands, blurry, low quality, different outfit, missing embroidery, closed mouth\",\n  \"parameters\": {\n    \"aspect_ratio\": \"9:16\",\n    \"lighting\": \"soft natural\"\n  }\n}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495131413_hcwyl2_HGIV0gta0AA4pCJ.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Nighttime Urban Portrait",
+      "category": "Profile / Avatar",
+      "description": "An intimate street photography prompt of a woman in an urban park setting with warm streetlight glow.",
+      "prompt": "A nighttime urban portrait of a young woman with long straight red hair and light freckles, sitting on a low stone wall in a park. She is wearing small round glasses, a grey fitted camisole dress with lace trim, a slightly oversized unzipped jacket falling off her shoulders, and a white lace thigh garter. She has visible tattoos on her arms and chest. She looks directly at the camera with a slightly parted lip expression, one finger gently touching her lips. Warm streetlight glows behind her, casting a soft golden halo, with trees and foliage in the background. Flash photography effect with sharp foreground subject and darker ambient surroundings, candid street style aesthetic, highly detailed.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495127663_cr6jen_HGHCw9DaEAAEX_s.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Anime-Inspired Manga Wall Portrait",
+      "category": "Profile / Avatar",
+      "description": "An alternative fashion portrait set against a wall of black-and-white manga panels.",
+      "prompt": "A stylized indoor portrait of a young woman with platinum blonde hair in high twin pigtails and straight bangs, posing on a bed. She is wearing a black cropped top, short ruffled skirt, fishnet stockings with garter straps, and long black knit arm warmers. Her expression is soft and slightly pouty, with glossy lips and flushed cheeks. The background is a wall fully covered in black-and-white manga panels, creating a bold graphic aesthetic. Soft, even lighting with minimal shadows, alternative e-girl / anime-inspired fashion style, high detail, editorial photography.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495127956_cdizlm_HGG_hahaIAApzCW.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Celebrity Selfie Selfie Generation",
+      "category": "Profile / Avatar",
+      "description": "A prompt for generating a close-up selfie of a celebrity with specific clothing and branding details using Nano Banana 2 via Hailuo AI.",
+      "prompt": "{\n  \"prompt\": \"Vertical close-up selfie of attractive {argument name=\"celebrity\" default=\"Kylie Jenner\"} with black hair playfully sticking her tongue out, wearing {argument name=\"clothing\" default=\"orange low-cut top and denim shorts jeans\"}, freckles visible, glasses, small elegant white '{argument name=\"text\" default=\"Keor\"}' embroidered on the lower border of the orange top, soft natural lighting, photorealistic, detailed skin and fabric textures, playful glamorous vibe, 8k\",\n  \"negative_prompt\": \"cropped, bad hands, blurry, low quality, different outfit, missing embroidery, closed mouth\",\n  \"parameters\": {\n    \"aspect_ratio\": \"9:16\",\n    \"lighting\": \"soft natural\"\n  }\n}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495133005_965syd_HGG4OsEWcAA5LVp.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Sunset Window Silhouette",
+      "category": "Profile / Avatar",
+      "description": "A mobile camera style prompt for a natural indoor portrait near a window at sunset.",
+      "prompt": "{\"meta\": {\"camera\": \"iPhone 17 Pro (front camera)\"}, \"scene\": {\"location\": \"window\", \"time\": \"sunset\"}, \"subject\": {\"identity\": \"Emma Myers\", \"pose\": {\"position\": \"standing near window\", \"back\": \"arched naturally\", \"torso\": \"slight twist\", \"hips\": \"shifted back\", \"legs\": \"one bent\", \"feet\": \"bare on floor\"}, \"expression\": \"soft distracted look\", \"outfit\": \"oversized shirt slipping slightly off back\", \"details\": {\"nails\": \"French manicure\", \"toes\": \"French pedicure\"}}}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495127693_ebf7yn_HGFvsa-aMAAcVw_.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Cinematic Late-Night Portrait",
+      "category": "Profile / Avatar",
+      "description": "A prompt for a quiet, cinematic portrait of a woman in a dark room lit by a television screen, featuring film grain and a shallow depth of field.",
+      "prompt": "Close-up portrait of a {argument name=\"subject\" default=\"woman\"} sitting in a dark room, illuminated only by the soft blue glow of a television screen. Wearing a {argument name=\"clothing\" default=\"loose vintage knitted sweater\"} with subtle texture visible in highlights. {argument name=\"hair\" default=\"Dark hair\"} partially covering her face, eyes reflecting the light. Background completely black. Subtle digital noise and film grain, shallow depth of field, quiet late-night cinematic mood.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409688199_c3hl4e_HGCh2lTaEAAaVa6.jpg"
+    },
+    {
+      "id": 25,
+      "title": "High-Contrast Fashion Studio Portrait",
+      "category": "Profile / Avatar",
+      "description": "A focused fashion photography prompt designed for Nano Banana Pro. It specializes in high-contrast lighting, sharp facial shadows, and a clean, pitch-black background to achieve a professional studio look.",
+      "prompt": "Surgically sculpted facial shadows, intense cheekbone highlights, fashion portrait of a {argument name=\"subject\" default=\"female model\"}, absolute restriction of light spill, razor-sharp shadow edges on the jawline, {argument name=\"background\" default=\"pitch-black background\"}, {argument name=\"lighting effect\" default=\"5-degree grid lighting effect\"}.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409693287_le1nmi_HGArQnTasAAUVmz.jpg"
+    },
+    {
+      "id": 26,
+      "title": "Editorial Mirror Selfie Edit",
+      "category": "Profile / Avatar",
+      "description": "A prompt designed to edit an existing photo into a high-quality editorial mirror selfie with specific makeup and outfit details.",
+      "prompt": "Edit this young woman's photo into a high-quality editorial. A mirror selfie of a woman with {argument name=\"hair style\" default=\"Layered Wolf Cut or shoulder-length Hush Cut\"} that looks textured & a little messy, wispy bangs, makeup; Defined natural eyebrows. Soft, rosy-peachy blush prominently visible on the apples of the cheeks and bridge of the nose, giving a healthy glow. Clear, glossy pink finish on the lips. Natural looking, minimal base. Light mascara or tight-lining to define the eyes, wearing a {argument name=\"top\" default=\"dark grey oversized t-shirt with a complex graphic of a human silhouette\"} and dark trousers. She holds a black phone in a dark patterned case with her right hand. The background is a {argument name=\"background\" default=\"plain grey wall with a partial view of a grey couch\"}. The lighting is natural. The camera is a smartphone camera.Ultra HD resolution, high dynamic range, 2:3 aspect ratio. Do not alter face.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409693894_ha17u2_HGBubXkb0AAZlWL.jpg"
+    },
+    {
+      "id": 27,
+      "title": "3D Paper-Cut Illustration Style",
+      "category": "Profile / Avatar",
+      "description": "This prompt transforms photos into charming 3D paper-cut illustrations using the Nano Banana model. It features a tactile paper texture, soft pastel colors, and a distinctive sticker-style border, perfect for creating stylized avatars or creative ID photos.",
+      "prompt": "Charming 3D paper-cut illustration, smooth rounded shapes, minimal character features ({argument name=\"character features\" default=\"dot eyes, blush cheeks\"}), {argument name=\"border style\" default=\"thick white sticker border\"} around subjects, {argument name=\"color palette\" default=\"gentle pastel colors\"}, soft even lighting, matte tactile art paper texture.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776237760395_6swed3_HF4CSdqasAQMxSJ.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Traditional Javanese Couple Studio Portrait",
+      "category": "Profile / Avatar",
+      "description": "A photorealistic prompt for a formal studio portrait of a young Southeast Asian couple wearing traditional Javanese-inspired black and gold attire.",
+      "prompt": "A formal studio portrait of a {argument name=\"subjects\" default=\"young Southeast Asian couple\"} wearing traditional Javanese-inspired attire. The man stands on the left, tall and composed, wearing a {argument name=\"male attire\" default=\"black high-collar beskap jacket with gold buttons, a decorative gold brooch, and a batik sarong with intricate brown patterns\"}. His hands are gently clasped in front of him. The woman sits gracefully on the right, wearing a {argument name=\"female attire\" default=\"black velvet kebaya-style top with a gold brooch, paired with a matching batik skirt\"}. She has elegant traditional hair styling adorned with gold floral hairpins. Her posture is poised, hands resting softly on her lap. Both subjects have calm, neutral expressions and are looking slightly toward the camera. The lighting is soft and studio-controlled, with gentle shadows and a dark neutral background. A subtle curtain drape appears on one side, and a light-colored bench is partially visible. Highly detailed, photorealistic, sharp focus, 85mm lens, shallow depth of field, cinematic lighting, ultra high resolution.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776137522282_sr6c9c_HFuUV37aMAAs_VK.jpg"
+    },
+    {
+      "id": 29,
+      "title": "Train-ad style book advertisement image",
+      "category": "Social Media Post",
+      "description": "A detailed Japanese prompt for generating a 16:9 business-book-style advertisement featuring a specific book image with Japanese copy points.",
+      "prompt": "Please generate an advertisement image.\n\n==== Ad specifications ===\n- Aspect ratio: 16:9 (horizontal)\n- Product to advertise: the book in the first attached image\n- Main eye-catcher: place the book from the first attached image in a three-dimensional way\n- Language: Japanese\n- Taste: advertisement for a business book\n\n# Text to include:\n- Pre-head copy: 【New print run decided about one week after release】\n\nBook “{argument name=\"book_title_en\" default=\"Designing from Zero with AI\"}” now on sale and doing well.\n\nAmazon Best Seller Ranking\nRanked No.1 in commercial design sales (as of 10/15)\nhttps://t.co/QxbYpfFVj6",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1763885539326_yao7in_G6WBYReawAAcp2x.jpg"
+    },
+    {
+      "id": 30,
+      "title": "Urban Beach Golden Hour Portrait",
+      "category": "Social Media Post",
+      "description": "A detailed cinematic portrait prompt for a young woman with a natural look standing in an urban beach setting during golden hour.",
+      "prompt": "A portrait of a young woman with a natural appearance, standing casually in an open area. Her body is positioned slightly sideways (3/4 view), with her head turned to the right as if looking at something in the distance. Her facial expression is calm, slightly serious, and dreamy. A gentle breeze moves a few strands of her hair and her clothing, creating a candid, lifelike feeling. Outfit: {argument name=\"outfit\" default=\"She wears an oversized white shirt made of light, thin fabric. The shirt is button-down, worn slightly open and off-shoulder on one side, subtly revealing one shoulder. The sleeves are rolled up to the elbows. She pairs it with high-waisted blue jeans.\"} The overall style is casual, effortless, slightly sensual but still clean. She wears a delicate silver necklace with a small white swan pendant. Makeup: Natural / soft makeup look. Light base with smooth, glowing skin. Subtle peach or pink blush. Soft red / rosy red lipstick as the main focal point. Natural eye makeup with thin eyeliner and light mascara. Overall clean girl aesthetic. Hair: Dark brown or black long hair with natural volume. Smooth and slightly shiny. Some loose strands fall around the face (face-framing). Hair appears slightly messy due to the wind (windy effect). Location: {argument name=\"location\" default=\"An open sandy beach-like area in an urban setting (urban beach vibe). Wide sandy ground. In the distance, there are modern high-rise buildings forming a city skyline. Some trees and large stadium-style light poles are visible. The atmosphere is spacious, quiet, and open.\"} Background: Modern buildings in the distance. Sky with thin, slightly dramatic clouds. The sun is low on the horizon (golden hour). Buildings and trees appear slightly backlit, creating a cinematic sense of depth. Lighting: {argument name=\"lighting\" default=\"Golden hour sunset lighting. Light source comes from behind the subject (backlighting). Visible sun flare entering the lens. Warm golden highlights on the edges of the hair and body (rim light). Soft shadows on the face, not too harsh. Overall warm, cinematic, slightly dreamy tone.\"} Aspect Ratio: 9:16",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668954649_rz15n2_HGSDhqnbMAAN77E.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Abstract Audio Visualization Portrait",
+      "category": "Social Media Post",
+      "description": "A sophisticated studio portrait prompt that combines realistic photography with vector illustrations representing sound waves.",
+      "prompt": "A full-body studio portrait combining realistic photography with minimal vector illustration. The subject stands upright, calm and centered, against a {argument name=\"background color\" default=\"flat dark purple background\"}. The image visualizes sound as abstract form.\n\nStudio lighting is soft and even, slightly from the left, neutral color temperature. Deep focus, sharp clarity.\n\nThe subject’s face must perfectly match the attached reference image only for identity. Clothing is modern and simple, not copied from reference.\n\n{argument name=\"waveforms color\" default=\"White and neon-accent\"} vector waveforms emerge from the chest and head area, wrapping around the body in smooth curves. Small hand-drawn dots and frequency lines float outward, as if audio is radiating into space. Clean separation between photographic subject and illustrated layers. Editorial album-cover aesthetic.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668946076_4dja41_HGR7QEHWEAAU8tk.jpg"
+    },
+    {
+      "id": 32,
+      "title": "Romantic Sunflower Field Portrait",
+      "category": "Social Media Post",
+      "description": "Generates a cinematic image of a girl in a yellow midi dress sitting in a sunflower field with a soft, film-grain aesthetic.",
+      "prompt": "A girl is sitting in tall green grass among {argument name=\"flowers\" default=\"sunflowers\"}. She is wearing {argument name=\"dress style\" default=\"a soft yellow, feminine midi dress with puff sleeves, a fitted waist, and a flowy skirt\"}. The dress has a delicate, romantic style. She is looking at the camera, with the same emotions as in the original image.\nIn the foreground, slightly to the side, a sunflower is partially visible and blurred (out of focus) to create a sense of depth and motion.\nHer hair is long, voluminous, and shiny, gently blowing in the wind, with some strands falling across her face.\nCinematic look with {argument name=\"effect\" default=\"subtle film grain\"}.\nFrench manicure nails.\nSkin appears smooth, glowing, and softly illuminated.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668946296_3n9vft_HGRzfgoa8AAXUbB.jpg"
+    },
+    {
+      "id": 33,
+      "title": "Golden Hour Selfie Couple",
+      "category": "Social Media Post",
+      "description": "A hyper-realistic selfie prompt for a couple lying on grass, focusing on identity preservation from a reference image.",
+      "prompt": "Use 100% uploaded image face details, Create a hyper-realistic selfie photo of {argument name=\"subjects\" default=\"a couple (man and woman)\"} with faces 100% identical to the uploaded reference, lying side by side on {argument name=\"background\" default=\"fresh green grass\"}, captured from a top-down angle. Their expressions are {argument name=\"expression\" default=\"natural Pouting or making a playful frown\"}.\nEnsure their face shapes, eyes, noses, and smiles mirror the reference exactly.\nLighting:\nGolden hour, warm sunlight gently illuminating their faces with soft shadows, creating a romantic and relaxed vibe. Hair gently blown by light wind.\nStyle & Details:\nRealistic candid couple shot, with natural skin texture, sharp focus, high detail, photorealistic, 4K quality.\nBackground:\nNatural green grass, calm, romantic atmosphere. The photo feels authentic like a real camera shot.\nAspect ratio: 9:16",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668947794_6dm45t_HGRiRCMbsAIE-eT.jpg"
+    },
+    {
+      "id": 34,
+      "title": "Glamorous Close-up Selfie",
+      "category": "Social Media Post",
+      "description": "A vertical selfie prompt for an attractive female figure with specific details on clothing embroidery and lighting.",
+      "prompt": "{\n  \"prompt\": \"Vertical close-up selfie of {argument name=\"subject\" default=\"attractive Kylie Jenner with black hair\"} playfully sticking her tongue out, wearing {argument name=\"clothing\" default=\"orange low-cut top and denim shorts jeans\"}, freckles visible, glasses, {argument name=\"embroidery\" default=\"small elegant white 'Keor' embroidered\"} on the lower border of the orange top, soft natural lighting, photorealistic, detailed skin and fabric textures, playful glamorous vibe, 8k\",\n  \"negative_prompt\": \"cropped, bad hands, blurry, low quality, different outfit, missing embroidery, closed mouth\",\n  \"parameters\": {\n    \"aspect_ratio\": \"9:16\",\n    \"lighting\": \"soft natural\"\n  }\n}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668949936_7x869g_HGRLqFeaIAAiEwW.jpg"
+    },
+    {
+      "id": 35,
+      "title": "Nostalgic 2000s Japanese Suburb",
+      "category": "Social Media Post",
+      "description": "Generates a nostalgic visual of a Japanese suburb with the aesthetic of old video footage from the 2000s.",
+      "prompt": "a {argument name=\"location\" default=\"Japanese suburb\"} in the the {argument name=\"time period\" default=\"2000s\"} atmosphere that like an {argument name=\"style\" default=\"old footage\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668978864_ex3y74_HGAirXKa8AEV-UB.jpg"
+    },
+    {
+      "id": 36,
+      "title": "Swimming Pool vs Rice Field Comparison",
+      "category": "Social Media Post",
+      "description": "A surreal comparison prompt for Nano Banana Pro juxtaposing a swimming pool with a traditional rice field.",
+      "prompt": "{argument name=\"subject one\" default=\"swimming pool\"} VS. {argument name=\"subject two\" default=\"rice field\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668963608_yn5q9l_HGAeLDjaAAEUdHQ.jpg"
+    },
+    {
+      "id": 37,
+      "title": "Moody Cinematic Meadow Portrait",
+      "category": "Social Media Post",
+      "description": "A moody and reflective cinematic portrait of a young man in a black puffer jacket standing in a field of yellow flowers.",
+      "prompt": "A moody cinematic portrait of a young man standing alone in a {argument name=\"location\" default=\"sea of blooming yellow flowers\"}, hands tucked into his jacket pockets, wearing a {argument name=\"outfit\" default=\"black baseball cap, glossy black puffer jacket, black shirt, and dark trousers\"}, looking off to the right with a quiet, reflective expression\nthe scene feels calm and poetic, with {argument name=\"lighting\" default=\"soft golden light diffused through a pale overcast sky\"}, creating a gentle glow on the",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668947141_d84a80_HGQ18Kva4AATjOS.jpg"
+    },
+    {
+      "id": 38,
+      "title": "Cyberpunk World War II Signboard",
+      "category": "Social Media Post",
+      "description": "A prompt for Nano Banana Pro that creates a cyberpunk-styled scene set in World War II, specifically featuring an alliance between Japan, Germany, and Italy with text on a signboard.",
+      "prompt": "{argument name=\"era\" default=\"World War II\"} with {argument name=\"alliance\" default=\"Japan, Germany, and Italy\"} 'Terrible Alliance' written on a signboard in {argument name=\"style\" default=\"cyberpunk\"} style",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668957847_6dwtmu_HGQPyWsakAExtlo.jpg"
+    },
+    {
+      "id": 39,
+      "title": "Grand Doorway Chiaroscuro Portrait",
+      "category": "Social Media Post",
+      "description": "A cinematic composition prompt for a woman looking back through a grand doorway, featuring a strong contrast between interior shadow and exterior light.",
+      "prompt": "{ \"scene\": { \"subject\": \"A woman standing in the center of a grand, dark doorway, looking back over her shoulder toward the camera.\", \"attire\": \"{argument name=\"clothing\" default=\"Yellow long-sleeved button-down shirt, dark blue skinny jeans, barefoot\"}.\", \"environment\": \"{argument name=\"environment\" default=\"Contrast between a dimly lit, ornate interior with antique gold-trimmed furniture and a bright, sunlit outdoor balcony seen through an archway\"}.\", \"composition\": \"Symmetrical framing, leading lines through the doorway, full-body shot.\" }, \"technical_settings\": { \"camera\": \"{argument name=\"camera\" default=\"Sony A7R IV, 35mm lens\"}\", \"aperture\": \"f/2.8 for sharp focus on subject with slight environmental depth\", \"lighting\": \"Chiaroscuro effect, silhouette-style interior with strong natural backlight from the archway, volumetric light hitting the subject's profile.\", \"color_palette\": \"Deep shadows, moody blacks, ochre yellow, and natural daylight highlights.\", \"details\": \"High-resolution, 8K, cinematic film grain, realistic skin textures, intricate wrought iron details above the door.\" } }",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668957609_nf9nt0_HGQE4FZWwAAklIa.jpg"
+    },
+    {
+      "id": 40,
+      "title": "Dramatic Interior Fashion Portrait",
+      "category": "Social Media Post",
+      "description": "An editorial fashion prompt focusing on geometric lighting shadows and hyper-realistic textures in an indoor setting.",
+      "prompt": "Hyper-realistic cinematic portrait of a {argument name=\"subject\" default=\"young white male with messy curly dark hair\"}, wearing a {argument name=\"clothing\" default=\"plain oversized black t-shirt and baggy dark pants with dark sneakers\"}. He is standing and leaning casually against a worn, textured indoor wall with peeling paint, hands in his pockets. Dramatic {argument name=\"lighting\" default=\"golden hour sunlight\"} is streaming through an unseen window, casting sharp, geometric window-frame shadows across his face, body, and the wall. On the right, there is a window sill with a potted feathery plant and an old vintage radiator below. Soft warm color grading, highly detailed, photorealistic, 8k resolution, editorial fashion photography style.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668947501_tcdx2g_HGPmIJ-W8AAIaVz.jpg"
+    },
+    {
+      "id": 41,
+      "title": "Candid Car Interior Sunset Portrait",
+      "category": "Social Media Post",
+      "description": "Ultra-realistic 8k prompt for a candid portrait of a woman inside a car with leather seats during sunset, styled as a smartphone photo.",
+      "prompt": "Create image: Use the attached reference image as a visual guide for the character’s appearance. Preserve key visual traits such as facial structure and overall proportions, while allowing small natural variations typical of real photography. The generated subject should clearly resemble the reference while remaining a natural photographic interpretation. Ultra-realistic 8k UHD, sharp facial details, visible pores, dewy porcelain skin, smartphone camera / iPhone look, no blur, no bokeh, shadows lifted, blacks flattened, no heavy grading, realistic golden hour lighting. The subject is seated inside a {argument name=\"car interior\" default=\"car with rich brown leather seats\"} during sunset, holding a phone in both hands. Outside the window are warm rural roadside details and soft evening scenery. She wears a {argument name=\"outfit\" default=\"white lace-trim camisole under a plush deep berry cardigan with relaxed blue jeans\"}, feminine and cozy. Dark brown hair is long, silky, straight with a soft side part and natural movement. Makeup is {argument name=\"makeup style\" default=\"glossy shimmer douyin style, glossy lips, aegyosal, subtle glow, grey contact lenses, radiant skin\"}. Pose is natural and candid, body angled diagonally across the seat, shoulders relaxed, gaze toward camera with slight head tilt, not center-facing, not stiff. Use the seat lines, car window frame, and horizon outside as leading lines. Warm sunset phone-photo feel, realistic reflections and soft shadow detail. --ar 2:3",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668956558_3hozm8_HGOuwV2akAAS0t-.jpg"
+    },
+    {
+      "id": 42,
+      "title": "The Food Galaxy: Cosmic Indian Street Food Solar System",
+      "category": "Infographic / Edu Visual",
+      "description": "A creative and detailed prompt for Nano Banana 2 to generate a surreal, photorealistic image of Indian street food floating in deep space, where each food item represents a celestial body (e.g., tandoori roti as the sun, golgappa as a planet, samosas as asteroids). The prompt specifies lighting, background elements (spice nebula, lassi Milky Way), and style.",
+      "prompt": "Create a cosmic/space scene where various Indian street foods are floating in deep space as if they are planets, moons, and celestial objects in a delicious galaxy.\n\nTHE FOOD SOLAR SYSTEM:\n- CENTER (Sun): A massive round tandoori roti, glowing from within like a star, with charred spots resembling sunspots, radiating warm golden light outward\n- PLANET 1 (closest): A perfect round golgappa/pani puri — crispy shell glistening, filled with spiced water visible through the opening. Tiny orbit ring of sev and chutney droplets.\n- PLANET 2: A round vada (medu vada) as a donut-shaped planet with a ring system made of coconut chutney\n- PLANET 3: A plate of round gulab jamuns as a cluster of sweet brown planets with syrup nebula around them\n- ASTEROID BELT: Dozens of floating samosas, pakoras, and bhel pieces scattered in a ring\n- PLANET 4 (gas giant): A huge round dahi vada — white yogurt surface like a cloudy gas giant, with tempering (tadka) marks resembling Jupiter's storms\n- COMET: A kebab skewer streaking across the scene with a trail of spice smoke and sparks\n- MOON: A round idli orbiting the dahi vada planet\n- NEBULA: A colorful cloud of turmeric (yellow), chili (red), and coriander (green) powders mixing in space, forming a stunning spice nebula\n\nBACKGROUND:\n- Deep space black with thousands of tiny stars (mustard seeds and cumin seeds floating as stars)\n- Distant galaxies made of swirling masala powder\n- The Milky Way visible but made of a stream of white lassi/buttermilk\n\nLIGHTING:\n- The tandoori roti \"sun\" provides warm orange light illuminating nearby foods\n- Each food item has its own subtle glow — the hot items emit warm light, the cold items (lassi, curd) emit cool blue light\n- Dramatic space lighting: stark bright highlights, deep black shadows, no atmosphere\n\nSTYLE: Photorealistic food photography meets NASA space photography. Every food item is rendered with appetite-triggering detail — crispy textures, steam, glistening oil, fresh garnishes — but floating in actual outer space with real stars and cosmic phenomena. This surreal combination is the kind of image people share saying \"this is the most Indian thing I've ever seen.\" 8K resolution.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775284657172_qor3qr_HE81-SpWAAAmvxM.jpg"
+    },
+    {
+      "id": 43,
+      "title": "Diagram Style Prompts for Nano Banana 2",
+      "category": "Infographic / Edu Visual",
+      "description": "A set of five style templates for generating stable, structured diagrams using Nano Banana 2. Users can replace the content within brackets to create different types of visual aids, such as menu-style lists, prescription forms, boarding passes, dashboard UIs, and diagnostic flowcharts.",
+      "prompt": "① Menu Style\nCreate a diagram of \"5 selected {argument name=\"side job skills\" default=\"skills to earn money with side jobs\"}\" in the style of a Japanese restaurant menu. Use vertical writing, brush strokes, and a Japanese paper-like background.\n\n② Prescription Style\nCreate a diagram of \"{argument name=\"AI usage\" default=\"correct way to use AI\"}\" in the style of a medical prescription. Include an Rx mark, white background, and medical blue color.\n\n③ Boarding Pass Style\nCreate a diagram of \"{argument name=\"departure point\" default=\"life without AI\"} → {argument name=\"destination\" default=\"life after AI utilization\"}\" in the style of an airline boarding pass. Include departure point, destination, and a barcode.\n\n④ Dashboard UI Style\nCreate a diagram comparing the performance of \"{argument name=\"comparison subjects\" default=\"ChatGPT vs Claude\"}\" in the style of a dark mode dashboard UI. Include KPI cards and graphs.\n\n⑤ Diagnosis Chart Style\nCreate a diagnosis chart for \"{argument name=\"AI tool\" default=\"AI tool\"}\" that suits you, in the style of a Yes/No branching flowchart. Include arrows and color-coded nodes.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775112288342_6nv3zt_HE2QnibbMAAf3cI.jpg"
+    },
+    {
+      "id": 44,
+      "title": "Image Redrawing and Style Transfer Prompt",
+      "category": "Infographic / Edu Visual",
+      "description": "A prompt designed for Nano Banana to analyze two figures (Figure 1 for style, Figure 2 for content) and redraw Figure 2 in the style of Figure 1, placing both the original Figure 2 and the redrawn version side-by-side on a white background without showing the logo.",
+      "prompt": "Carefully study Figure 1, and redraw Figure 2 according to its requirements. Place Figure 2 and the redrawn version on the left and right sides of the same white background image, ensuring the logo is not visible.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026344158_mh1ljp_HEthF1BaYAAkRb-.jpg"
+    },
+    {
+      "id": 45,
+      "title": "Artemis II Mission Journal Diorama",
+      "category": "Infographic / Edu Visual",
+      "description": "A complex, structured prompt for Nano Banana using Python-like class definitions to generate a hyper-detailed diorama visualization of an astronaut's mission-planning journal for the Artemis II mission, focusing on the transition of 2D sketches into physical 3D miniatures.",
+      "prompt": "do this for Artemis II mission: class Artemis_Journal_Diorama:\n    def __init__(self, subject=\"Artemis II Mission\"):\n        # AI infers the correct materials, textures, and desk environment\n        self.stage = \"AI‑inferred astronaut’s mission‑planning journal lying open on an AI‑inferred technical workstation.\"\n        self. lighting = \"AI‑inferred mixed illumination: task‑lamp warmth + cool instrument‑panel spill.\"\n\n    def semantic_2D_to_3D_growth(self):\n        # AI infers what '2D mission sketches' look like for this subject\n        page_texture = (\n            f\"AI‑inferred handwritten notes, trajectory arcs, module schematics, \"\n            f\"and mission annotations related to {self.subject}, rendered as precise 2D graphite diagrams.\"\n        )\n\n        # AI infers what physical 3D elements should emerge from those sketches\n        diorama_pop = (\n            f\"2D mission diagrams transition into physical 3D miniatures: \"\n            f\"AI‑inferred spacecraft components, crew figures, lunar geometry, \"\n            f\"and mission‑specific hardware rising seamlessly from the paper.\"\n        )\n\n        return [page_texture, diorama_pop]\n\n    def scatter_ephemera(self):\n        # AI infers mission‑relevant desk objects without hard‑coding categories\n        return infer_aerospace_ephemera(self.subject)\n        # Examples (AI‑inferred, not fixed): mission patches, navigation tools,\n        # micro‑scale lunar models, printed telemetry, procedural checklists,\n        # archival headlines, engineering pencils, etc.\n\nrender(Artemis_Journal_Diorama())",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026348576_nceyfl_HEso4rBacAA3ZI3.jpg"
+    },
+    {
+      "id": 46,
+      "title": "Cities as Kinetic Sculptures Grid",
+      "category": "Infographic / Edu Visual",
+      "description": "A prompt for generating a 2x2 grid of four different famous cities transformed into unique, looping kinetic sculptures. It specifies the materials (brass, glass, polished wood), the mechanisms for each city type (vertical skyline, light grid, rolling waves, spinning towers), and the museum gallery setting and lighting.",
+      "prompt": "A 2x2 grid of 4 random famous cities turned into looping kinetic sculptures on museum plinths\n[Top Left: random real European city as a vertical kinetic skyline with moving trams and tiny lights]\n[Top Right: random real Asian megacity as a multi-layered kinetic light grid with sliding blocks]\n[Bottom Left: random real coastal city with rolling wave mechanisms and rotating landmarks]\n[Bottom Right: random real desert or inland city with lifting arms and spinning towers]\nPhotoreal miniature kinetic sculptures made of brass, glass, and polished wood, subtle motion implied by blurred rods and tracks, illuminated display plinths in a gallery setting, soft museum lighting, gentle reflections on the floor, 60mm perspective for elegant compression, shallow depth of field isolating each sculpture, warm white seamless backdrop, crisp focus on intricate mechanics.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774939640406_b4ds87_HEdzuqEacAAnZX-.jpg"
+    },
+    {
+      "id": 47,
+      "title": "Medieval Altarpiece Display of Ghormeh Sabzi",
+      "category": "Infographic / Edu Visual",
+      "description": "A complex, multi-panel prompt designed to visualize an international dish (Ghormeh Sabzi) as a medieval altarpiece. It details the structure of the three panels, requiring elements like ingredient specimens, a 3D pop-up diorama, and preparation steps rendered in a 3D designer toy style, all within a museum exhibition setting.",
+      "prompt": "<instruction> Input A is a famous dish (photo or dish name). Analyze the dish's ingredient taxonomy, preparation methodology, cultural preparation setting, and historical documentation style.\nOptional Input B is a style reference (3d mod designer toy luxury product packaging).  \nGoal: Three-panel folding display (12\" tall, 36\" wide when open) structured like a medieval altarpiece, with each panel revealing different aspects of the dish's story through museum-quality presentation.\nRules:\nLeft panel: 15-20 ingredients mounted as specimens in tiny bottles with handwritten Latin/scientific labels\nCenter panel: 3D pop-up kitchen diorama with cultural figure preparing dish, architectural elements from origin region\nRight panel: 6-8 precise preparation steps as 3d mod designer toy style\nCloses into protective case with magnetic closure and embossed exterior\nExterior: ornate typography with dish name in gold foil\nSmall drawer at base containing actual spice sample or \"secret ingredient\"\nColor palette drawn from traditional pottery/textiles of origin culture\nInclude tiny rolled \"scroll\" with full recipe in calligraphy\nOutput: ONE image, 16:9 showing triptych fully opened, shot straight-on, museum exhibition lighting </instruction>",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774939639285_clddgz_HEd1ZZRaAAAnsZB.jpg"
+    },
+    {
+      "id": 48,
+      "title": "Hyper-Realistic Product Photography and Infographic Prompts for Pepsi",
+      "category": "Infographic / Edu Visual",
+      "description": "Two image generation prompts: one for high-quality product photography of a chilled Pepsi can, and another for a hyper-realistic vertical exploded infographic illustrating the ingredients of the soft drink with detailed textures and minimalist styling.",
+      "prompt": "Image 1 : High-quality professional product photography of a chilled {argument name=\"beverage brand\" default=\"Pepsi\"} can with condensation water droplets and a refreshing, icy look. The aluminum can appears crisp and glossy with realistic highlights, subtle reflections, and visible cold texture. Shot in a minimalist commercial beverage advertising style against a pure white background with soft natural shadows. Sharp focus, ultra-clean composition, modern aesthetic.\n\nImage 2 : Create a hyper-realistic vertical exploded infographic illustrating the ingredients of a Pepsi soft drink. At the top, clear carbonated water shown as sparkling liquid with fine rising bubbles. Below it, floating white sugar crystals with sharp crystalline texture. Beneath that, a rich amber-brown caramel color layer with glossy, syrup-like depth. Next, a subtle translucent layer representing phosphoric acid with a clean liquid look. Below it, abstract aromatic particles symbolizing natural flavors, light and minimal. Further down, small dark caffeine granules suspended mid-air. At the bottom, a chilled blue aluminum cola can standing upright with realistic condensation droplets and metallic reflections. Pure solid white background, soft studio lighting, subtle realistic shadows under each floating layer, ultra-sharp focus, DSLR macro photography look. Clean minimalist infographic labels with thin pointer lines for each ingredient. Premium beverage advertising aesthetic, modern, photorealistic.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774939622894_abmpx7_HEpcCEDbMAAA7YY.jpg"
+    },
+    {
+      "id": 49,
+      "title": "Technical Architectural Blueprint of a Smash Burger",
+      "category": "Infographic / Edu Visual",
+      "description": "A highly specific prompt for Nano Banana Pro to generate a technical architectural blueprint of a classic smash burger on deep navy drafting paper. The prompt demands hyperrealistic food rendering with precise measurement lines, stack height callouts, and detailed labels connected by glowing CAD lines, showcasing the model's ability to handle complex text and technical fidelity.",
+      "prompt": "Technical architectural blueprint of a Classic Smash Burger on deep navy drafting paper. Hyperrealistic food hero centered-left, dramatically lit from upper left, warm studio spotlight, cross-section view revealing every layer in precise stack order, lacy-edged patties visible in full photorealistic color, cheese mid-cascade, bun toasted golden, sauce pooling at base catching warm light. Blueprint linework in electric blue, precise measurement lines, stack height callouts, patty thickness cross-section, bun diameter diagram, sauce trajectory arc, grid overlay. Labels connected by thin glowing CAD elbow-joint lines, no crossovers: \"{argument name=\"label 1\" default=\"BRIOCHE BUN sesame-crowned, butter-toasted, 11cm diameter\"}\" \"{argument name=\"label 2\" default=\"SMASH PATTY ×2  80/20 chuck, 85g each, crust-temp 220°C\"}\"  \"{argument name=\"label 3\" default=\"AMERICAN CHEESE  single-fold melt, 2 slices, full cascade}\"  \"CARAMELIZED ONION  45min low-heat, moisture-reduced, dark\"  \"BREAD & BUTTER PICKLE  4mm slice, brine-bright, translucent\"  \"HOUSE SAUCE  thousand island base, 18g applied, amber\". Labels clustered right and top, white Helvetica Neue Light uppercase, thin italic descriptors below. Compass rose bottom-left, scale bar bottom-center, revision block top-right. Title block double-border bottom-right: \"DISH: THE SMASH // CLASSIFICATION: AMERICAN CLASSIC // BUILD SPEC: Engineered to be the last burger you ever need.\" 4K, tack sharp, electric blue linework glowing softly, warm golden burger tones popping against cool navy. Craveable.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774853727476_vzwqfl_HEl-TT4XYAAoOW2.jpg"
+    },
+    {
+      "id": 50,
+      "title": "Four-Panel Manga: The Magic of Numbers",
+      "category": "Infographic / Edu Visual",
+      "description": "A prompt used with Nano Banana Pro (Gemini 3 Pro Image) to generate a four-panel manga titled 'The Magic of Numbers,' illustrating how financial figures like deficits and budgets can be politically manipulated or reframed as investments.",
+      "prompt": "How settlement and budget figures change their appearance through political magic.\n\nJust by rephrasing a deficit as an investment, behold the wonder.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774853752508_6gtj87_HElV3IRaAAAWdPa.jpg"
+    },
+    {
+      "id": 51,
+      "title": "Monochrome Engraving Portrait Style",
+      "category": "Infographic / Edu Visual",
+      "description": "A detailed prompt for Gemini Nano Banana Pro 2.0 to generate a portrait in the style of a vintage engraving illustration, emphasizing black ink linework, cross-hatching, and classical printmaking aesthetics, based on an uploaded reference photo.",
+      "prompt": "Use the Uploaded photo as reference, Vintage engraving illustration style, highly detailed black ink linework, dense parallel hatching and cross-hatching, precise contour engraving lines, woodcut and etching influence, classical printmaking aesthetic, monochrome black and white palette, intricate line density variation to create depth and volume, curved line flow following form anatomy, stippling accents for soft shading, old master engraving technique, baroque illustration feel, antique scientific illustration style, ultra fine (line precision), high contrast with clean negative space, ornamental yet anatomical rendering, hand-engraved texture simulation, timeless classical art style, meticulous craftsmanship, no color, no gradients, purely line-based shading.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774766201498_o4hur3_HEh58mObYAA2GPX.jpg"
+    },
+    {
+      "id": 52,
+      "title": "Deconstructed Ingredients Visualization",
+      "category": "Infographic / Edu Visual",
+      "description": "A mathematical-style prompt for Nano Banana to visualize the deconstructed ingredients of a famous international dish, combining elements like miniature toy chefs, floating AR UI panels, and radar charts on a slate serving board.",
+      "prompt": "( Deconstructed_Ingredients_{argument name=\"dish name\" default=\"[DISH_NAME]\"} * 1.5 ) + \n( Miniature_Plastic_Toy_Chef * 1.2 ) + \n( Floating_Frosted_Glass_AR_UI_Panels * 1.5 ) + \n( Flavor_Profile_Radar_Charts * 1.0 ) + \n( Slate_Serving_Board * 1.0 ) +\n( Blurred_Cookbook_Background_{argument name=\"dish name 2\" default=\"[DISH_NAME]\"} * 0.8 ) +\n( Pure_White_Studio_Void * 1.0 ) - \n( Human_Sized_Chef / 2.0 ) - \n( Messy_Plating / 2.0 )",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774766197462_4smifr_HEYWiLEbYAA3lky.jpg"
+    },
+    {
+      "id": 53,
+      "title": "Caravaggio Meets National Geographic Dissection",
+      "category": "Infographic / Edu Visual",
+      "description": "A highly descriptive and conceptual prompt for Nano Banana Pro, instructing the generation of a dissected natural object (specimen) lit dramatically like a Caravaggio painting but with the detail of National Geographic photography. It requires specific text overlays and a mood blending science and sacred beauty.",
+      "prompt": "[NATURAL OBJECT] dissected as if by a master naturalist who found it in the wild. Split and pinned open like a specimen, but lit as if Caravaggio worked for National Geographic. Every internal structure glowing with its own material truth. Cross-section so sharp it feels violent. Interior so beautiful it feels sacred. The full object present, one half intact, one half opened to its core, every layer at the resolution of obsession. Background: pure black velvet. The object floats in it like something precious and dangerous. Labels pressed close, handwritten-weight serif, never floating: \"[STRUCTURE]\" / \"[MATERIAL TRUTH]\" / \"[AGE OR SCALE]\" \"[OBJECT] DISSECTED\" title in warm ivory caps, upper left. \"[One line that makes you lean closer]\" italic beneath. Mood: Audubon illustration meets Caravaggio meets the most beautiful science photograph ever taken. 4K, specimen lighting, extraordinary interior detail, nothing clinical, everything alive.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774679864588_1sottm_HEcBXn-bAAArfLY.jpg"
+    },
+    {
+      "id": 54,
+      "title": "Slow Motion Pour Food Photography Prompt for Nano Banana 2",
+      "category": "Infographic / Edu Visual",
+      "description": "A detailed prompt for Nano Banana 2 designed to generate ultra high-speed food photography, freezing a dramatic liquid pour over a dish. It specifies cinematic lighting, hyperreal textures, and editorial typography, mimicking the style of Albert Watson and Harold Edgerton.",
+      "prompt": "[DISH] at the precise moment of a dramatic [LIQUID] pour in ultra high-speed photography, liquid cascade frozen mid-fall in perfect clarity. Hero [DISH] center on matte [COLOR] surface, [LIQUID] pouring from above in one cinematic ribbon catching warm single-source light, splitting and branching into suspended droplets and threads as it hits the surface. Splatter crown frozen at moment of impact, droplets suspended in perfect arcs. Every surface texture hyperreal: glistening, steaming, sauce pooling in slow motion. Each element labeled with ultra-thin lines in clean uppercase: \"[INGREDIENT] [descriptor]\". Dish name in elegant editorial typography: \"[DISH NAME]\". Subtitle: \"[TAGLINE]\". Mood: Albert Watson food photography meets Harold Edgerton fluid dynamics meets Michelin-star editorial. 4K, tack sharp every thread and droplet, warm single-source light, extraordinary and craveable.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774679860151_6dlyu4_HEbyUG5bAAAKfFb.jpg"
+    },
+    {
+      "id": 55,
+      "title": "Technical Blueprint of an AI GPU Cluster",
+      "category": "Infographic / Edu Visual",
+      "description": "A highly detailed prompt for Gemini Nano Banana Pro to generate a futuristic, cinematic image of a technical blueprint transforming into a photorealistic, self-assembling AI GPU cluster on a polished brass drafting table, emphasizing technical details, lighting, and composition.",
+      "prompt": "A detailed technical blueprint of a high-performance AI GPU cluster placed on a polished brass drafting table, with a photorealistic miniature AI server system self-assembling from it — multiple GPU accelerator units (sleek black and metallic modules with neon green accents) rising from the dimension lines, high-speed interconnect bridges threading through the tolerance annotations, and dense compute nodes forming from the grid layout.\n\nStacks of GPU cards slide into server chassis above the parts list, each unit locking in with precision. NVLink-style connectors and high-bandwidth interconnects assemble seamlessly between GPUs, forming a powerful parallel compute network. Rack-mounted AI servers emerge vertically, with layered compute blades building upward in perfect alignment.\n\nA liquid cooling system forms from exploded-diagram callouts — transparent cooling pipes with glowing coolant flowing through them, cold plates attaching to GPUs, and radiators assembling with high-performance fans. Heat dissipation fins and airflow channels dynamically shape around the system.\n\nA tiny engineer in futuristic protective gear stands on a GPU module inspecting circuits with a holographic diagnostic interface, while another miniature technician connects high-speed data cables into a switch unit. Fiber optic lines glow faintly, representing active data transfer.\n\nFunctional details illuminate — GPU core lights pulsing softly, status LEDs blinking in synchronized patterns, data streams visualized as glowing lines moving between nodes, and monitoring panels activating during assembly.\n\nSignature tools of the trade — precision screwdriver, thermal paste applicator, anti-static tools, fiber connectors, and a digital diagnostic tablet — rest across the blueprint’s title block, partially integrated into the scene.\n\nAll elements grow organically from the blueprint like a 3D mechanical diorama — circuit traces rising from printed schematics, GPU modules emerging from drawn outlines, cables threading through pencil grid lines. Seamless transformation from 2D blueprint into a fully operational AI infrastructure.\n\nLIGHTING:\nSoft studio lighting combined with strong neon green and cool blue glows from GPUs and data pathways. Subtle reflections from the brass surface and volumetric light enhancing depth.\n\nCAMERA & LENS:\nShot on a full-frame camera, 35mm lens. Slight low-angle perspective to emphasize scale and power. Cinematic depth of field with focus on central GPU cluster.\n\nCOMPOSITION:\nVertical 2:3 format. Central stacked GPU cluster rising upward with symmetrical balance. Clean negative space around edges with layered depth.\n\nSTYLE & MOOD:\nFuturistic, cinematic, high-end AI infrastructure aesthetic inspired by NVIDIA design language. Powerful, clean, and cutting-edge.\n\nDETAILS:\nUltra-detailed textures — matte black metal, glowing accents, micro circuitry, cooling liquid reflections, cable braiding, LED indicators. 8K resolution, HDR,",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774679857399_jv9q38_HEaKU1hbwAEfD6i.jpg"
+    },
+    {
+      "id": 56,
+      "title": "2x2 Grid Pop-Up Cookbook Diorama Prompt for Nano Banana",
+      "category": "Infographic / Edu Visual",
+      "description": "A structured instruction set for Nano Banana to generate a 2x2 grid, where each panel represents an open book spread for a different country's dish, featuring 2D vintage sketches on the left page and a 3D pop-up diorama of the finished dish on the right, all styled as a cohesive atlas series.",
+      "prompt": "<instructions>\n[Use the UNIVERSAL WRAPPER above exactly as-is.]\n\nIf input includes ingredients, pick 4 distinct countries with famous dishes that fit those ingredients (hidden gems welcome). Output one 2x2 grid: each panel shows an open book spread for that country.\n\nPer panel:\n- Left page: 2D vintage sepia sketches (timeline/illustrated recipe flow, minimal text).\n- Right page: 3D pop-up diorama of the finished steaming dish emerging from the page.\n- A tiny chef mini stands beside the dish.\n- All 4 books look like one cohesive atlas series.\n- Only readable text: engraved plate “Dish ({argument name=\"country name\" default=\"Country\"})”.\n\nStyle: Cinematic top-down lighting emphasizing 2D vs 3D depth, macro detail, cohesive atlas design, clean background, shallow DOF, no logos, no long text.\n</instructions>",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774594333696_3c0r8k_HEKnYm6bMAA3jf9.jpg"
+    },
+    {
+      "id": 57,
+      "title": "Cinematic Podcast Studio Portrait",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for a professional podcast host in a modern studio setup, featuring warm accent lighting and realistic equipment details.",
+      "prompt": "A professional {argument name=\"host description\" default=\"podcast host sitting at a wooden desk in a modern studio setup\"}, facing the camera with a confident and friendly expression. He is wearing a {argument name=\"clothing\" default=\"fitted black shirt\"} and sitting in a comfortable chair. A high-quality podcast microphone on a boom arm is positioned close to his mouth. On the desk are a notebook with handwritten notes, a coffee mug, and an audio interface with connected cables. The background features {argument name=\"background lighting\" default=\"stylish indoor plants and warm red-orange accent lighting\"}, creating a clean, cinematic studio atmosphere. Soft key lighting on the face, subtle rim lighting, shallow depth of field, ultra-realistic details, 50mm lens, f/1.8, professional color grading, high contrast, 8K, YouTube podcast aesthetic.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495135499_o1874c_HGGCN9XbYAAdTKw.jpg"
+    },
+    {
+      "id": 58,
+      "title": "Japanese TV Program Style Image Generation",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt template for Nano Banana Pro to generate images in the style of a Japanese TV program, allowing the AI to determine the overall atmosphere, including captions and interview content, based on a brief scenario.",
+      "prompt": "Generate an image in the style of a Japanese TV program.\nLet the AI consider the overall atmosphere of the image, including captions and interview content/answers associated with the following details:\n\n{argument name=\"theme\" default=\"NISA poverty. Morning news program. A 20-year-old female idol being interviewed at a woman's home.\"}",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775544748808_lquxrd_HFL4N_TbQAAG5ah.jpg"
+    },
+    {
+      "id": 59,
+      "title": "Cinematic Festival Photo of Millie Bobby Brown",
+      "category": "YouTube Thumbnail",
+      "description": "A highly detailed, cinematic, photorealistic prompt for Nano Banana 2 to generate an image of Millie Bobby Brown at an outdoor festival near a Ferris wheel. The prompt specifies her appearance, clothing, dynamic pose, lighting conditions (dusk light combined with neon rim light), camera settings (portrait orientation, telephoto lens, shallow depth of field), and overall mood.",
+      "prompt": "\"Create a highly detailed, cinematic, photorealistic lifestyle photograph of {argument name=\"subject\" default=\"Millie Bobby Brown\"} at an outdoor festival during early evening. She has long, slightly wavy hair and a playful expression, smiling with her teeth visible while looking back over her right shoulder directly at the camera. Her makeup is light and natural. She is wearing sunglasses resting on top of her head, large teal-colored drop-shaped earrings, and a bright yellow festival wristband on her right wrist.\n\nShe has a slim, fit body and is dressed in a light greenish-gray cropped short-sleeve t-shirt with a faded print on the front, paired with light blue ripped denim cut-off shorts. On her feet, she wears classic black high-top canvas sneakers with white laces, a white toe cap, and white soles.\n\nHer pose is dynamic and confident: she is standing with her back facing the camera, her torso twisted as she looks over her right shoulder. Her right arm is slightly raised with a relaxed hand near her waist, while her left arm hangs naturally. Her weight is mostly on her extended left leg, with her right leg slightly bent, creating a casual and energetic posture.\n\nThe setting is a lively outdoor festival, resembling an amusement park. In the background, there is a large Ferris wheel illuminated with neon pink and white lights along its spokes and rim. Blurred figures of people walking can be seen in the background, and the ground appears dark, like a temporary paved surface.\n\nThe lighting combines soft dusk light with strong, cool artificial ambient light coming from the Ferris wheel. The neon lights create a glowing rim light around her hair, shoulders, and silhouette, while a soft front fill light clearly illuminates her face and body.\n\nThe overall mood is vibrant, youthful, energetic, and cinematic, capturing the lively atmosphere of a summer festival. The color palette emphasizes neon pink, bright white, light denim blue, greenish-gray, black, and soft pink tones.\n\nThe image should be captured in a portrait orientation (9:16), using a slightly low camera angle and a tight framing (medium close-up or American shot), with the subject occupying almost the entire frame. Use a telephoto lens between 85mm and 135mm to compress perspective and emphasize the subject, with a shallow depth of field to keep her extremely sharp while the background remains softly blurred with bokeh. The final result should be highly detailed, with sharp focus on the subject, vibrant and contrasting colors, professional lighting, and 8K resolution quality.\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775112286065_i3xthk_HE2rSFhXkAAGgfN.jpg"
+    },
+    {
+      "id": 60,
+      "title": "Cinematic Street Photography of Man Slipping on Banana Peel",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for generating an ultra-realistic, cinematic street photography image capturing a young man mid-fall after slipping on a banana peel, emphasizing the motion freeze effect, scattering tech items, and a shocked facial expression.",
+      "prompt": "Ultra-realistic cinematic street photography of a young man slipping on a banana peel in a modern city walkway, caught mid-air in a dramatic falling pose, shocked facial expression, arms flailing, everyday tech items (laptop, headphones, cables, smartphone, gaming controller, backpack, drone) floating and scattering around him in slow motion, urban background with tall buildings and pedestrians slightly blurred, natural daylight, motion freeze effect, high-speed photography, sharp focus on subject, depth of field, realistic shadows, 8K, photorealistic.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775112277740_pkbnuk_HEzF5TzbgAESrQg.jpg"
+    },
+    {
+      "id": 61,
+      "title": "April Fool's Fake News Image Generation Prompt",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for Nano Banana 2 to generate fake news images for April Fool's Day, specifically formatted as a Japanese TV news screen capture, without explicitly mentioning 'April Fool's'.",
+      "prompt": "Create a unique idea for April Fool's fake news. A capture of a Japanese TV news screen. Do not write the words 'April Fool's Day'. The date is April 1st.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026362379_ejfku4_HExuovobAAAKXJ_.jpg"
+    },
+    {
+      "id": 62,
+      "title": "Split Scene 'Before and After Payday' Prompt for Nano Banana Pro",
+      "category": "YouTube Thumbnail",
+      "description": "A Nano Banana Pro prompt for creating an ultra-realistic split scene image illustrating the contrast between 'Before Payday' (tired, messy room, dim lighting) and 'After Payday' (stylish, confident, luxury background), including bold meme text overlays.",
+      "prompt": "Ultra-realistic split scene of a young man. Left side: sitting on a bed in a small messy room, tired face, empty wallet, dim lighting, depressed mood. Right side: same man after payday, wearing stylish clothes and sunglasses, holding cash, confident smile, bright lighting, luxury background. Add bold meme text: “{argument name=\"meme text 1\" default=\"Before Payday \"}” and “{argument name=\"meme text 2\" default=\"After Payday \"}”. Cinematic lighting, 8K realism, sharp details, viral social media style.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774679872174_0ww0yb_HEcPzw6X0AAT6fU.jpg"
+    },
+    {
+      "id": 63,
+      "title": "Cinematic Hollywood-Style Street Market Walk",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for generating a highly cinematic, Hollywood-style photo based on an uploaded image. The scene is a busy night street market with colorful lights and motion blur on surrounding people, emphasizing the main subject's sharp focus, confident walk, and dramatic contrast.",
+      "prompt": "Create a highly cinematic, Hollywood-style photo of a person using the face from the uploaded image. The person is walking confidently through a busy street market at night filled with colorful lights, neon signs, and glowing stalls. The camera captures a mid-shot from slightly low angle, giving a powerful and dramatic feel. People around are moving in motion blur, creating a sense of energy and chaos, while the main person is sharp and in focus. Warm and cool lights mix together, reflecting on the ground and surroundings. Light smoke and atmosphere enhance the depth of the scene. The person is wearing stylish modern clothing like a jacket, t-shirt, jeans, and sneakers. Cinematic lighting, dramatic contrast, vibrant colors, shallow depth of field, ultra realistic, movie-scene composition, 8k, Hollywood film look.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774421477984_goxo7r_HEMUD0tbUAAlveq.jpg"
+    },
+    {
+      "id": 64,
+      "title": "Cinematic photo of a woman on a subway platform with motion blur",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for Nano Banana 2 (Gemini Nano Banana Pro) to create a realistic cinematic photograph of a woman on a subway platform. The prompt emphasizes motion blur of a passing train in the background, contrasting with the sharp focus and stillness of the subject. It details the subject's outfit (oversized blazer, short skirt, knee-high boots), expression, and the atmospheric lighting of the station.",
+      "prompt": "Create a realistic cinematic photo of a woman using the face from the uploaded image. She is standing on a subway platform while a train passes behind her at high speed, creating motion blur. The woman is still and in sharp focus, looking slightly to the side with a calm and confident expression. She is holding a bouquet of flowers wrapped in paper in one hand. The outfit is stylish and modern - an oversized blazer, short skirt or shorts, and knee-high boots. The lighting is soft but cinematic, with natural indoor tones from the station lights. The background shows the moving train blurred with streaks of motion. The floor reflects a bit of light, adding depth. Cinematic photography, motion blur effect, atmospheric depth, realistic shadows, high detail, aesthetic composition.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774421480586_gzj5g8_HELMn15bgAAEhVt.jpg"
+    },
+    {
+      "id": 65,
+      "title": "Cinematic frame of silver silence",
+      "category": "YouTube Thumbnail",
+      "description": "A detailed, cinematic prompt for Nano Banana Pro describing a scene of 'silver silence' with high atmospheric depth. It emphasizes the contrast between vibrant orange hair and a muted silver grass field, aiming for a hauntingly beautiful frame.",
+      "prompt": "Exploring atmospheric depth in Nano Banana Pro. The contrast between the vibrant orange hair and the muted silver grass field creates a hauntingly beautiful cinematic frame. 👘✨",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774421491405_4ka6fn_HEJKP-SXoAAVgBy.jpg"
+    },
+    {
+      "id": 66,
+      "title": "Nano Banana 2 Brushstroke Title Logo Prompts (4 Styles)",
+      "category": "YouTube Thumbnail",
+      "description": "Four detailed prompts for generating different styles of brushstroke title logos using Nano Banana 2, including Battle Anime, Colorful Pop, Horror, and Cyberpunk styles. Users can replace the placeholder {TEXT} with their desired title.",
+      "prompt": "1. Battle Anime Style:\n\"Title logo for the text '{argument name=\"Text\" default=\"TEXT\"}'.\nRough, powerful brushstrokes, ink splatters and bleeding, intense brush strokes.\nExplosive energy, flames, lightning, and speed lines in the background.\nImpactful, like the title of a shonen manga battle work.\nHigh contrast, glow effects, dramatic, dynamic composition, 4K.\nDo not include any background images, scenery, or decorative scenes.\nThe background must be a solid color (white or black) or transparent.\"\n\n2. Colorful Pop Style:\n\"Title logo for the text '{argument name=\"Text\" default=\"TEXT\"}'.\nBrushstroke font but pop and colorful, merging neon colors and gradients with the ink.\nCombine ink splashes with pop shapes (circles and stars).\nBright and impressive design, like an anime opening logo.\nVivid colors, clean and high resolution.\nDo not include any background images, scenery, or decorative scenes.\nThe background must be a solid color (white or black) or transparent.\"\n\n3. Horror Style:\n\"Title logo for the text '{argument name=\"Text\" default=\"TEXT\"}'.\n\nDistorted and unsettling brushstrokes, crumbling calligraphy, thin and elongated abnormal strokes.\nInk is not only black but also blood-like reddish-black ink that bleeds, dripping expressions, and viscous texture.\nStrong blurring and bleeding, irregular and unstable shapes.\n\nAbnormal expressions where parts of the text melt, bleed, or collapse.\nSlight blur or double image (ghosting) included.\n\nEffects:\n・Faintly and eerily glowing border (red or pale blue light)\n・Thin, fog-like smoke\n・Noise, glitch, grainy particles\n・Ink splatters like blood (subtle)\n\nOverall, emphasize quiet terror, anxiety, and a sense of unease.\nAtmosphere like a Japanese horror or psychological horror movie title.\n\nHigh contrast, dark tone, cinematic, ultra high definition, 4K, masterpiece, best quality, ultra detailed, typography, logo design\nDo not include any background images, scenery, or decorative scenes.\nThe background must be a solid color (white or black) or transparent.\"\n\n4. Cyberpunk Style:\n\"Title logo for the text '{argument name=\"Text\" default=\"TEXT\"}'.\n\nFuturistic and sophisticated cyberpunk style design.\nA hybrid typeface based on brushstrokes, where parts of the strokes are digitally transformed and reconstructed.\n\nMerge smooth, sharp lines with geometric, technological edges.\nInk expression is clean, with minimal bleeding or converted into a stylized form.\n\nColors are based on neon (cyan, magenta, purple, blue),\nComposed of glowing lines, borders, and gradients.\n\nEffects:\n・Glitch (light and stylish)\n・Hologram-like transparency\n・Light particles and digital noise\n・Scan lines, fine lines, and fragments in a UI style\n\nFuturistic presentation where parts of the text are pixelated, disassembled, and reconstructed.\n\nClean, sharp, high contrast, glowing, futuristic,\nUltra high definition, 4K, masterpiece, best quality, ultra detailed, typography, logo design\nDo not include any background images, scenery, or decorative scenes.\nThe background must be a solid color (white or black) or transparent.\"",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774334476231_0emrm3_HEIE7_IaIAICL_T.jpg"
+    },
+    {
+      "id": 67,
+      "title": "Cinematic Night Taxi Portrait with Teal and Orange Grading",
+      "category": "YouTube Thumbnail",
+      "description": "A detailed prompt for generating a cinematic portrait shot from outside a reflective car window at night. The subject is seated in the rear, looking directly at the camera, with rain and neon reflections on the glass, using a high-contrast teal-and-orange color palette.",
+      "prompt": "\"Image from subject, medium close-up, shot from outside through a reflective car window. The subject is ({argument name=\"subject position\" default=\"seated in the rear right passenger seat\"}), leaning back against the headrest, looking directly toward the camera through the glass. A hand is visible resting on the interior window frame. Wearing a light-colored crew-neck t-shirt and dark-tinted round sunglasses. The setting is a taxi interior at night. The background is a blurred urban landscape with bright bokeh from traffic and neon signs. Rain droplets and condensation are present on the glass surface. Cinematic teal-and-orange color palette. Vibrant red and green neon reflections are projected onto the subject and the window glass. High-contrast lighting with deep, crushed shadows and warm, hazy highlights. Dense 35mm film grain, heavy glass reflections, lens flares, and soft chromatic aberration at the edges. \"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774248313255_l6y14w_HEDWL3mXoAEbP_F.jpg"
+    },
+    {
+      "id": 68,
+      "title": "Drake with Orbiting Glass Music Interfaces",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for generating an image of Drake surrounded by numerous 3D Spotify and Apple Music interface cards. It specifies the material (translucent frosted glass), movement (orbiting, motion blur), lighting (soft glow from cards), and aesthetic (futuristic AR concept, high-end editorial photography).",
+      "prompt": "Numerous 3D Spotify and Apple Music interface cards orbiting Drake at varying depths.\nMaterial: Translucent frosted glass (glassmorphism) with soft rounded edges and subtle glowing borders.\n Movement: Some cards are in the extreme foreground, partially obscuring Drake, while others drift into the distance behind him.\nVisual Accents: Dynamic motion blur on the edges of the cards to suggest a swirling, orbiting movement.\nLIGHTING & COMPOSITION\nLighting: Natural tones with enhanced professional photo quality. The soft glow from the interface cards subtly illuminates Drake’s face.\nFocus: Strong depth of field. The background and extreme foreground cards are artistically blurred, keeping the focus sharp on Drake and the closest player interfaces.\nComposition: A cinematic wide or medium shot that emphasizes the scale of the floating AR elements.\nAESTHETIC\nHigh-end editorial music photography, futuristic AR concept, clean and airy vibe. 8k resolution, sophisticated lighting, and realistic textures on the glass cards.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774074523220_tvlp28_HD33QM4boAAv5bd.jpg"
+    },
+    {
+      "id": 69,
+      "title": "Cinematic Food Short Video Prompt (Summary)",
+      "category": "YouTube Thumbnail",
+      "description": "A summary of a cinematic food short video prompt, which was used to generate images in Nano Banana Pro and then converted into a video using Kling 3.0 Omni. The prompt was generated by GPT-5.",
+      "prompt": "A cinematic food short video composed of 4 cuts, emphasizing warm lighting and ASMR sound. It smoothly transitions from rhythmic ingredient cuts captured with a macro lens to a slow-motion frying scene. Shallow depth of field is used to depict cute hand plating, concluding with the finished dish and the lingering feeling of the meal. Utilizing match cuts and motion blur to create an immersive experience where sight and sound seamlessly connect.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1774074543760_krfqhl_HD0VdVtaoAAMrXL.jpg"
+    },
+    {
+      "id": 70,
+      "title": "Image Transformation Prompt for Nano Banana Pro (Content Creator Studio)",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for Google Nano Banana Pro that instructs the model to transform an existing image by placing the subject in a modern content creator studio setting, adding professional podcast equipment, acoustic foam, and cinematic LED lighting, while preserving the subject's face.",
+      "prompt": "Transform this image into a modern content creator studio. Place the subject sitting at a desk with a professional podcast setup, including a mounted microphone arm and studio microphone in front of them. Add acoustic foam panels on the walls for a soundproof studio look. Include colorful LED tube lights (blue and pink tones) in the background for a cinematic YouTube aesthetic. He's wearing a nice jacket with nice apple airpods.Keep the subject’s face realistic and unchanged, with natural skin tones. Add soft, professional lighting on the face (key light + subtle rim light).\nStyle: high-quality YouTube creator setup, cinematic lighting, vibrant but clean colors, sharp focus, professional studio environment, modern and minimal.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1773902654437_eb5buk_HDuy3wKb0AAGQlp.jpg"
+    },
+    {
+      "id": 71,
+      "title": "Cinematic 3x3 Grid Camera Angle Prompt",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt for Nano Banana 2 to generate a cinematic 3x3 grid presenting nine different camera angles of the same female subject standing next to a car outdoors at dusk. It specifies various shots (close-up, wide shot, high-angle, etc.), blue-hour lighting, and a consistent subject appearance across all frames, aiming for a professional cinematography reference sheet style.",
+      "prompt": "A cinematic 3×3 grid presenting multiple camera angles of the same female subject outdoors at dusk. A young woman wearing a patterned black shirt stands beside a car on a rural road, surrounded by open fields and distant hills. Each frame shows a distinct shot: extreme close-up, medium shot, over-the-shoulder, wide shot, high-angle top-down, low-angle, profile, three-quarter rear view, and full back view. Natural blue-hour lighting, soft sky gradients, realistic colors, shallow depth of field, cinematic framing. Consistent subject appearance across all frames, film-still aesthetic, professional cinematography reference sheet style, ultra-realistic photography.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1773816078093_vzf9za_HDlj765bEAEC_Be.jpg"
+    },
+    {
+      "id": 72,
+      "title": "Decorative Cinematic Title Font Generation",
+      "category": "YouTube Thumbnail",
+      "description": "A prompt template designed to generate an original decorative cinematic title font based on a specific word, visually evoking the meaning of that word, with the background color chosen according to the design.",
+      "prompt": "Based on the word “{argument name=\"word\" default=\"[WORD]\"},” design an original decorative cinematic title font that visually evokes the meaning of the word. Use your imagination to create a unique and original design without being limited by existing typefaces. Choose the background color according to the design.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1773729529792_e6vk8h_HDg46Ggb0AAA08C.jpg"
+    },
+    {
+      "id": 73,
+      "title": "Anime Style Girl in Blazer Uniform Prompt for Nano Banana 2",
+      "category": "YouTube Thumbnail",
+      "description": "A detailed prompt for Nano Banana 2 to generate an image of a cute anime-style girl in a blazer uniform, suitable for use as a streaming screen background, with specific details on appearance, setting, and composition.",
+      "prompt": "A cute anime-style girl. Brown bob hair with a round silhouette, large, gentle brown eyes. Wearing a stylish blue blazer uniform with a brown bow tie, white socks, and loafers. She is smiling gently, looking at the camera with a bashful, pleasant expression. Front view composition, showing her from the waist up over a desk. The background is a calm atmosphere, like a corner of a cafe with warm light streaming in. Expressing cuteness and healing with sparkling, shojo manga-style depiction and soft colors. As a streaming screen, a semi-transparent chat window and viewer count UI are subtly placed. Aspect ratio 16:9.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1773729534161_9rww1i_HDd4e_pXUAAICue.jpg"
+    },
+    {
+      "id": 74,
+      "title": "Cyberpunk Science Portrait",
+      "category": "YouTube Thumbnail",
+      "description": "A cinematic close-up prompt for Nano Banana 2 to generate a portrait of a young woman with wet hair, featuring mathematical formulas and scientific equations projected across her face in a dark, moody, high-contrast cyberpunk aesthetic.",
+      "prompt": "Make a cinematic close-up portrait of a young woman’s face in side profile, wet hair strands on her skin, intense reflective eyes, mathematical formulas and scientific equations projected across her face and neck, glowing white handwritten symbols, physics diagrams and abstract calculations overlay, futuristic holographic projection, dark moody background, dramatic lighting, high contrast, detailed skin texture, cyberpunk science aesthetic, shallow depth of field, volumetric lighting, photorealistic, 8k, film still, sci-fi atmosphere.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1773643978890_2n6bg6_HDdEWxPbkAAAmCm.jpg"
+    },
+    {
+      "id": 75,
+      "title": "Piano Prodigy Manga Story",
+      "category": "Comic / Storyboard",
+      "description": "A detailed prompt for Nano Banana Pro to generate a four-panel manga depicting the story of a piano prodigy named Erz and his factory.",
+      "prompt": "{argument name=\"format\" default=\"4-panel manga\"} titled {argument name=\"name\" default=\"The Prodigy of the Piano World, Erz\"} depicting {argument name=\"story\" default=\"from the founding of the piano factory to the sale of the Erz piano!\"}",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668959387_j8vufw_HGQWvJ_bMAAuRic.jpg"
+    },
+    {
+      "id": 76,
+      "title": "Nano Banana Pro Character Sheet Template",
+      "category": "Comic / Storyboard",
+      "description": "A professional character sheet template for Nano Banana Pro designed to maintain identity across multiple views including front, back, profile, and action poses.",
+      "prompt": "A professional character sheet template for Nano Banana Pro designed to maintain identity across multiple views including front, back, profile, and action poses.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582159842_nquk61_HGNU2FdbMAAFXSo.jpg"
+    },
+    {
+      "id": 77,
+      "title": "Pixar Style Cool Boy Illustration",
+      "category": "Comic / Storyboard",
+      "description": "A 3D digital illustration prompt in the style of Pixar, featuring a character with specific accessories and a minimalist background.",
+      "prompt": "A detailed 3D Pixar-style digital illustration of a {argument name=\"character\" default=\"cool young boy with voluminous, wavy white hair and dark sunglasses\"}. He is sitting on a small wooden chair in a relaxed, cross-legged pose against a stark black background. He is wearing a simple {argument name=\"outfit\" default=\"light gray t-shirt, dark teal or green trousers, and chunky white sneakers\"}. His right hand holds a lit cigarette, and his left hand holds a {argument name=\"prop\" default=\"white Starbucks coffee cup\"} with the full green mermaid logo facing forward. The lighting is soft and stylized, casting clean highlights on his hair and clothes. The perspective is centered on the character, with ample negative space above and around him.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582156498_m4tdpc_HGJ1kR4bYAA5WVu.jpg"
+    },
+    {
+      "id": 78,
+      "title": "Samurai War Tent Cinematic Shot",
+      "category": "Comic / Storyboard",
+      "description": "A cinematic motion-focused prompt for a scene inside a samurai war tent during a sandstorm, designed for Nano Banana Pro.",
+      "prompt": "Cinematic motion shot inside a {argument name=\"location\" default=\"war tent\"} during a {argument name=\"weather\" default=\"sandstorm\"}. The older samurai is turning his body away from the Shogun, mid-motion, slightly blurred. His movement feels reactive, not controlled. In the background, another enemy guard is approaching from the front. The Shogun is now partially out of frame, no longer the focus. Dust and light beams fill the scene. Dynamic composition, motion blur, cinematic realism.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409690960_eo99n7_HGBARLhXIAAZr-r.jpg"
+    },
+    {
+      "id": 79,
+      "title": "Unraveling Figure Effect Comparison",
+      "category": "Comic / Storyboard",
+      "description": "A surreal prompt for Nano Banana Pro and ChatGPT 1.5 that creates a photorealistic person whose arm is dissolving into thousands of colorful threads.",
+      "prompt": "A standing male figure, photographed from the waist up, whose entire right arm and shoulder is slowly unraveling into {argument name=\"thread colors\" default=\"thousands of red and black threads\"} like a sweater being pulled apart the threads float and drift upward into darkness above. His face is {argument name=\"expression\" default=\"stoic\"}, looking down at his dissolving hand with quiet acceptance. Background is a {argument name=\"background\" default=\"deep matte black\"}. Left side of body is perfectly normal, photorealistic skin. The contrast between the real and the unraveling is the entire story. Studio lighting, single soft key light from the left. Thread textures ultra-detailed, each strand individually visible. On one of the longer drifting threads near the bottom, visible only on close inspection. Vertical 9:13 format.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776137528977_nncr9t_HFsleOiXsAAUazT.jpg"
+    },
+    {
+      "id": 80,
+      "title": "The Painting That Refused To Be Finished",
+      "category": "Comic / Storyboard",
+      "description": "A creative prompt for a surreal scene where a giant painted forest on a desert canvas begins to turn into a 3D living environment.",
+      "prompt": "An enormous canvas — taller than a building — stands in the middle of a {argument name=\"environment\" default=\"barren cracked desert\"} at golden hour. The painting on it is almost complete: a {argument name=\"painted scene\" default=\"hyperrealistic landscape of a lush green forest\"}. But at the edges of the painted forest, the paint is actively peeling away and the trees are crawling off the canvas into the real desert — painted trees becoming three-dimensional, roots cracking into the dry earth, leaves casting real shadows. A {argument name=\"observer\" default=\"tiny human figure\"} stands at the base of the canvas looking up, dwarfed by its scale, unsure whether to step into the painted world or pull the trees back. The boundary between painted and real is the most detailed part — half flat brushstroke, half living texture. On the wooden frame of the canvas, Vertical 9:13 format. Ultra photorealistic, 8K, no text overlays, cinematic color grading.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776137530258_cl6gg0_HFrplk_aQAADwv5.jpg"
+    },
+    {
+      "id": 81,
+      "title": "Hyper-realistic Cyborg Side Profile",
+      "category": "Comic / Storyboard",
+      "description": "A high-detail prompt for generating a half-human, half-cyborg portrait with a mix of digital painting and architectural sketch styles.",
+      "prompt": "A hyper-realistic side profile of a {argument name=\"subject\" default=\"man\"}, half-human half-cyborg. Left side of the face is deconstructed to show complex {argument name=\"armor color\" default=\"red\"} armor plates, gears, and wires. Sharp, melancholic gaze. Style: detailed digital painting mixed with {argument name=\"background style\" default=\"white background architectural sketches\"}.\n\nHigh-contrast lighting, 8k resolution, cinematic. ar 4:5",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776129403908_torhvy_HFiRcmHXUAArQzG.jpg"
+    },
+    {
+      "id": 82,
+      "title": "3x3 Storyboard Grid of a Young East Asian Woman",
+      "category": "Comic / Storyboard",
+      "description": "A highly detailed prompt for generating a 3x3 storyboard grid featuring a young East Asian woman in consistent clothing and setting, specifying nine different poses and compositions for commercial product photography.",
+      "prompt": "3×3 storyboard grid, nine panels, same subject and outfit, consistent teal studio background, soft diffused lighting, clean editorial lifestyle photography\nyoung East Asian woman, natural makeup, black hair tied back, wearing white fitted top, blue/cream color-block cardigan with red strap, blue jeans, sneakers, pastel blue over-ear wireless headphones\npanel sequence (left→right, top→bottom): 1 standing adjusting headphones, front view\n2 close-up portrait touching earcup\n3 side profile sitting on tall stool\n4 lying on stomach with cassette tapes + retro player\n5 extreme close-up headphones + face detail\n6 tilted head smiling portrait\n7 low-angle crouch reaching headphones toward camera\n8 forced perspective product shot, headphones close to lens\n9 lying on back relaxed pose\nstyle: minimal, pastel tones, soft shadows, sharp focus, commercial product photography, consistent framing, balanced grid layout, mix of wide/medium/close shots",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776096294741_qdh5lw_HFeqZZMbQAABJh9.jpg"
+    },
+    {
+      "id": 83,
+      "title": "Cinematic diptych of teenagers on a rooftop",
+      "category": "Comic / Storyboard",
+      "description": "A prompt for generating a cinematic diptych composition featuring a teenage boy and girl in Japanese school uniforms on a rooftop, focusing on close-up portraits and a nostalgic, slice-of-life mood.",
+      "prompt": "Cinematic diptych composition of a teenage boy and girl in Japanese school uniforms on a rooftop. Top frame: close-up portrait of the girl with short bob hair, soft natural smile, looking at camera, subtle camera focus frame overlay. Bottom frame: close-up of the boy holding a DSLR camera, looking through the lens, capturing the moment. Soft natural daylight, clear sky, calm atmosphere. Minimalist composition, strong negative space, clean framing. Slice-of-life storytelling, nostalgic mood",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776096296395_upbt9g_HFec-cBa4AAFVwk.jpg"
+    },
+    {
+      "id": 84,
+      "title": "AI-generated 4-panel manga: The Vanishing Magic Ball",
+      "category": "Comic / Storyboard",
+      "description": "A title for an AI-generated 4-panel manga created using Nano Banana Pro, titled 'The Vanishing Magic Ball,' featuring Carp and Camp.",
+      "prompt": "AI image generation 4-panel manga\n \nTitle\nThe Vanishing Magic Ball\n\nCarp and Camp\n\nI wonder if the names are okay...\n\nNishimura-san...\n\nIt's just a personal hobby...",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776096306532_79pim1_HFdltCdbAAEkFYQ.jpg"
+    },
+    {
+      "id": 85,
+      "title": "Manga page prompt for Nano Banana Pro",
+      "category": "Comic / Storyboard",
+      "description": "A prompt for Nano Banana Pro to generate a single manga page in a 'manga style' (漫画風) featuring two sisters discussing something important that one cannot remember.",
+      "prompt": "Create one page of a manga featuring these two people. White background with black lines.\nManga theme: {argument name=\"manga theme\" default=\"An older sister who absolutely cannot remember something important, and her younger sister who cannot guess what it is\"}\nThe manga panels progress from the top right to the bottom left.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775458537463_my0cnw_HFKJBz2bMAEYSrq.jpg"
+    },
+    {
+      "id": 86,
+      "title": "Four-Panel Manga: Boomerang of Double Repayment",
+      "category": "Comic / Storyboard",
+      "description": "A prompt for generating a four-panel manga titled 'Boomerang of Double Repayment' using Nano Banana Pro, referencing Hideki Saijo's song 'Boomerang Street'.",
+      "prompt": "4-panel manga\n\nTitle\nBoomerang of Double Repayment\n\nIs this the start of the new fiscal year?\n\nHideki Saijo\n\nIt must be Boomerang Street\n\nThe song is...",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026359024_dih5c6_HExOUhgboAAZwU5.jpg"
+    },
+    {
+      "id": 87,
+      "title": "Reference Character Posing Grid Study Prompt",
+      "category": "Comic / Storyboard",
+      "description": "A detailed prompt for nano banana to generate a 2x3 grid perspective study of a reference character, showing six specific panels from extreme wide to extreme close-up, focusing on maintaining character consistency and tailoring poses to the camera distance.",
+      "prompt": "16:9 landscape, 2x3 grid perspective study of the reference character on a solid off-white background. 6 panels in strict order: 1. Extreme Wide (silhouette focus), 2. Full Body (dynamic pose), 3. Waist-Up (torso twist), 4. Bust Shot (strong posture), 5. Face Close-Up (expression), 6. Extreme Close-Up (facial details/eyes).\n- Consistency: Maintain identical facial structure, hair, and proportions across all panels.\n- Posing: Tailor gestures to camera distance—broad movements for wide shots, subtle nuances for close-ups.\n- Aesthetic: Consistent lighting and art style; no borders, text, or background environments.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026353345_nztfg3_HEwdhneWkAA2At1.jpg"
+    },
+    {
+      "id": 88,
+      "title": "Nano Banana Pro 4-Panel Manga Prompt: Absolute Zero Ignore",
+      "category": "Comic / Storyboard",
+      "description": "A prompt used to generate a 4-panel manga titled 'Absolute Zero Ignore,' depicting extreme indifference and a 'cannon of disinterest' being fired.",
+      "prompt": "AI Image Generation 4-Panel Manga\n\nTitle\nAbsolute Zero Ignore\n\nSuper ignore\n\nA cannon of disinterest explodes\n\nIf the goal was to cause a flame war\n\nServes you right! I guess? lol",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026363502_xzejsx_HEvbm-hb0AAgl0a.jpg"
+    },
+    {
+      "id": 89,
+      "title": "Nano Banana Pro 4-Panel Manga Prompt: The Formula for Buzz",
+      "category": "Comic / Storyboard",
+      "description": "A prompt used to generate a 4-panel manga titled 'The Formula for Buzz' in the style of Reiwa Roman, focusing on algorithm countermeasures and ranking experiments (Sandwich Man, Tokyo 03).",
+      "prompt": "AI Image Generation 4-Panel Manga\n\nTitle\nThe Formula for Buzz\n\nReiwa Roman style\nAlgorithm countermeasures\n\nExperiment\nComedian Ranking 1st place\nSandwich Man\n\nComedy Skit Ranking 1st place\nTokyo 03\nOther\nTrying out 4-panel manga…",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026361098_gpipwn_HEvWv5Fa8AAbe0g.jpg"
+    },
+    {
+      "id": 90,
+      "title": "Nano Banana Pro 4-Panel Manga Prompt: The Ultimate Choice",
+      "category": "Comic / Storyboard",
+      "description": "A prompt used to generate a 4-panel manga titled 'The Ultimate Choice (Religiously),' focusing on the spiritual cost (karma) of receiving 'all wealth' rather than its physical value.",
+      "prompt": "AI Image Generation 4-Panel Manga\n\nTitle\nThe Ultimate Choice (Religiously)\n\nPresenting the 'spiritual cost (karma)' of receiving 'all wealth' rather than its physical value.",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026363419_impnno_HEs8NGmacAAllEB.jpg"
+    },
+    {
+      "id": 91,
+      "title": "Four-Panel Manga: The Truth of the Sanctuary",
+      "category": "Comic / Storyboard",
+      "description": "A prompt for generating a four-panel manga titled 'The Truth of the Sanctuary' using Nano Banana Pro, discussing themes of exploitation and the nature of heaven and hell.",
+      "prompt": "4-panel manga\n\nTitle\nThe Truth of the Sanctuary\n\nGaia = Harm = Rip-off\n\nParadise = Rip-off\n\nHeaven and Hell\nAre the same whether it's Gaia or Paradise\n\nIsn't that strange! The world is...",
+      "languages": [
+        "ja"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775026358811_i7hpz6_HEs6YvdbUAAEMFa.jpg"
+    },
+    {
+      "id": 92,
+      "title": "Organic Skincare Product Advertisement",
+      "category": "Product Marketing",
+      "description": "A nature-inspired atmospheric product advertisement prompt for organic baby skincare, featuring botanical elements and rustic textures.",
+      "prompt": "nature inspired atmospheric organicism: A nature-inspired atmospheric product advertisement for \"{argument name=\"brand name\" default=\"VERDANA Organic Baby Skincare\"}\". A small amber glass bottle and a matching cream jar rest beautifully nestled inside a bed of {argument name=\"botanical elements\" default=\"fresh green sage leaves, sprigs of dried purple lavender, and draped soft white linen cloth\"}, all placed on a warm, sunlit rustic wooden surface. The background is in soft-focus with a shallow depth of field, featuring blurred terracotta wall textures accented with climbing ivy. Hand-drawn, illustrative typography reading exactly \"{argument name=\"slogan\" default=\"GROWN FROM THE EARTH\"}\" floats gently above the products in slightly imperfect, organic, elegant letterforms. The overall color palette is muted and earthy, heavily featuring sage green, terracotta, warm ochre, and slate cream. Broad natural window lighting creates a soft, honest, and evenly diffused illumination across the scene. The image features a subtle chalk and watercolor paper texture overlay, offering an open, airy composition with generous negative space, evoking a deep sense of warmth, purity, and calm. Moderately high artistic stylization. 4:5 Aspect Ratio.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668952833_doyyp5_HGHEJ-zb0AAhHMA.jpg"
+    },
+    {
+      "id": 93,
+      "title": "Tropical Shoreline Jeweled Swimsuit Prompt",
+      "category": "Product Marketing",
+      "description": "A technical JSON prompt for Nano Banana Pro featuring a female model walking through shallow water in a high-fashion jeweled swimsuit.",
+      "prompt": "A technical JSON prompt for Nano Banana Pro featuring a female model walking through shallow water in a high-fashion jeweled swimsuit.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582159733_nff86g_HGNSm9BaAAEV5lA.jpg"
+    },
+    {
+      "id": 94,
+      "title": "Commercial Beverage Lifestyle Shot",
+      "category": "Product Marketing",
+      "description": "A professional advertising style prompt featuring a bicycle and beverage bottles, designed to incorporate a specific person's likeness.",
+      "prompt": "A clean commercial lifestyle shot featuring a {argument name=\"vehicle\" default=\"red bicycle\"} with a green crate full of {argument name=\"beverage\" default=\"Heineken 0.0 bottles\"}. A woman (use my uploaded image) wearing a stylish skirt stands beside the bicycle, gently tilting a bottle to her lips as she drinks. Natural relaxed pose, subtle confidence, soft daylight, minimal pastel background, fresh summer vibe. Condensation on the bottle, crisp label visibility, shallow depth of field, high detail, vibrant greens and reds, editorial advertising style, candid yet polished composition.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582155416_w5h7mq_HGM97pTakAAu9aW.jpg"
+    },
+    {
+      "id": 95,
+      "title": "Luxury Cosmetic Product Shot",
+      "category": "Product Marketing",
+      "description": "High-speed photography style prompt for a luxury skincare product with dynamic water splashes and fruit elements.",
+      "prompt": "Premium cosmetic product shot of a {argument name=\"product\" default=\"red glass dropper serum bottle\"} emerging from a dramatic water splash ring, surrounded by floating {argument name=\"fruit\" default=\"ripe strawberries\"} and water droplets frozen in motion, reflective wet {argument name=\"color\" default=\"pink\"} surface, pastel pink background, bright studio lighting, high-speed photography look, hyper-realistic texture, luxury skincare advertisement, macro product photography, cinematic lighting, 8k, depth of field.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582156581_ujnp3b_HGMvVHfaEAAhsbw.jpg"
+    },
+    {
+      "id": 96,
+      "title": "Geometric Abstract Fashion Editorial",
+      "category": "Product Marketing",
+      "description": "A high-fashion photoshoot prompt featuring a bold urban outfit against a colorful geometric wall.",
+      "prompt": "A high-fashion editorial photoshoot of a stylish woman leaning casually against a modern geometric wall. She is wearing a {argument name=\"outfit\" default=\"bold red blazer, matching red-orange trousers, a black-and-white patterned top, and white sneakers\"}. She has a confident relaxed pose with hands in pockets, looking slightly upward. The background is a {argument name=\"background\" default=\"vibrant abstract wall with large geometric blocks in yellow, blue, red, and white\"}, creating a strong modern art aesthetic. Clean studio lighting, sharp focus, vibrant colors, fashion magazine style, ultra high resolution, cinematic composition, shallow depth of field, premium advertising look. Minimal clean floor texture, strong contrast, trendy urban fashion vibe, professional editorial photography.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582152977_mmguso_HGMmlsObIAAEIHg.jpg"
+    },
+    {
+      "id": 97,
+      "title": "Wooden Beer Mug Render",
+      "category": "Product Marketing",
+      "description": "A simple prompt for a close-up 3D render of a wooden beer mug on a bar.",
+      "prompt": "closeup 3d render of a {argument name=\"object\" default=\"wooden mug of beer\"} on a {argument name=\"location\" default=\"bar\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582150268_9lhz8u_HGMHD9jaUAAus2b.jpg"
+    },
+    {
+      "id": 98,
+      "title": "Cartoon Cat Group T-Shirt Mockup",
+      "category": "Product Marketing",
+      "description": "A professional product photography prompt for a teal t-shirt featuring a cluster of expressive cartoon cats.",
+      "prompt": "Ultra-realistic top-down product photography of a neatly folded V-neck t-shirt placed on a light wooden surface. The t-shirt is pastel teal/washed aqua color with a soft fabric texture and subtle faded shading. On the front print: a group of 8 highly detailed, stylized cartoon-realistic cats arranged closely together, facing forward. Each cat has exaggerated, expressive facial features — big glossy eyes, wide pupils, quirky crossed eyes, and playful goofy expressions. Several cats have their tongues sticking out in different directions, creating a humorous and chaotic vibe. Cat details: Mixed fur colors: ginger/orange tabby, cream, beige, light brown, and grey tones Soft, fluffy fur with hyper-detailed strands Rounded faces, small noses, and slightly chubby cheeks Variety of expressions: surprised, confused, silly, excited One or two cats looking slightly cross-eyed High emotional exaggeration, almost Pixar-style but more detailed Composition: Cats tightly grouped in a triangular cluster filling the chest print area Bottom row slightly cropped by shirt fold for realism Balanced spacing with layered depth (front and back rows) Lighting: Soft diffused studio lighting Gentle shadows under the folds and around the print Even illumination, no harsh contrast Style: Hyper-realistic + stylized 3D illustration blend High resolution, crisp details, professional product mockup Clean background, minimalistic aesthetic Camera: Top-down flat lay shot Slight perspective depth but mostly symmetrical Quality tags: 8K, ultra-detailed, sharp focus, photorealistic fabric texture, professional e-commerce product shot.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582153538_vsodvv_HGKny8SbsAAd40N.jpg"
+    },
+    {
+      "id": 99,
+      "title": "Luxury Fashion Throne Portrait",
+      "category": "Product Marketing",
+      "description": "An ultra-realistic cinematic prompt for a man sitting on a leather throne, focusing on luxury aesthetic and specific accessory details.",
+      "prompt": "ultra realistic cinematic luxury fashion portrait recreating the exact composition, lighting and atmosphere of the reference image while using the attached face photo as the identity of the man, powerful stylish man sitting confidently in a {argument name=\"furniture\" default=\"large glossy black leather throne chair\"} with a relaxed dominant posture, legs apart and arms resting on the chair armrests, looking directly forward with a calm confident expression, natural realistic facial proportions and skin texture from the attached face image, wearing narrow dark sunglasses and a {argument name=\"headwear\" default=\"metallic crown\"} placed on the head, outfit must match the reference style exactly. {argument name=\"outerwear\" default=\"large black fur coat\"} creating a dramatic luxury aesthetic with dark tailored trousers, multiple silver rings on the fingers and subtle visible hand tattoos, behind the man on the wall is a large sculptural metallic crown artwork creating a layered visual crown effect behind the head, dark cinematic studio environment with cool toned moody lighting and light haze creating depth, dramatic directional lighting highlighting the fur texture, metal crown reflections and facial structure, luxury hip hop royalty fashion editorial style, ultra photorealistic, extremely detailed textures on fur, leather chair, metal crown and jewelry, cinematic color grading with deep shadows and cool tones, high dynamic range, 85mm portrait photography lens look, shallow depth of field focusing on the subject, 8k ultra detailed realism",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582157603_w4wc2u_HGJ5zPXbQAABgOA.jpg"
+    },
+    {
+      "id": 100,
+      "title": "Cockpit Interior Grid View",
+      "category": "Product Marketing",
+      "description": "A prompt for generating a realistic 2x2 grid showing various angles of a detailed vehicle cockpit interior, including steering wheel and dashboard views.",
+      "prompt": "photorealism, {argument name=\"grid layout\" default=\"2x2\"} grid of detailed {argument name=\"subject\" default=\"cockpit interior\"} views: wideangle inside, steering wheel, dashboard, view from the passenger seat towards the driver seat",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495129550_2c2f9r_HGJH-QIbUAAdSEd.jpg"
+    },
+    {
+      "id": 101,
+      "title": "Multi-View Car Sheet",
+      "category": "Product Marketing",
+      "description": "A prompt for generating a four-view design sheet of a sports car, covering front, side, top, and back perspectives with photorealistic quality.",
+      "prompt": "photorealism, {argument name=\"subject\" default=\"car sheet\"}, four-view, side view, top view, backside view, front view  \n- car has {argument name=\"wheels\" default=\"4\"} wheels  \n- car is a {argument name=\"car type\" default=\"double seater sports car\"}  \n- back wheels are same with as the car",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495131708_2cl09o_HGJH1RMbAAADzZC.jpg"
+    },
+    {
+      "id": 102,
+      "title": "Photorealistic Car Transformation",
+      "category": "Product Marketing",
+      "description": "A prompt designed to transform an image into a photorealistic clean car with authentic decals on a plain background.",
+      "prompt": "turn this into a photorealism of a {argument name=\"car type\" default=\"clean car\"}, make all decals and stickers on the car real and meaningful, car on a {argument name=\"background\" default=\"white background\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495126356_q7wva8_HGJHpKlaYAAoe_p.jpg"
+    },
+    {
+      "id": 103,
+      "title": "Surreal Absurdist Digital Painting",
+      "category": "Product Marketing",
+      "description": "A creative prompt for an absurdist digital painting advertisement, featuring surreal landscapes, isolation themes, and a giant pharmaceutical capsule.",
+      "prompt": "Surreal Absurdist Digital Painting:\n\nA highly stylized, surreal absurdist digital painting advertisement featuring the elegant, modern typography \"{argument name=\"product name\" default=\"NEVERMIND Deep Sleep Capsules\"}\". A solitary human figure wearing {argument name=\"clothing\" default=\"flowing white linen pajamas\"} stands at the edge of an endless, perfectly flat ocean made entirely of matte black sand that realistically ripples and waves like liquid water. Low-lying atmospheric ground fog rolls across the dark shoreline. The sky above is a {argument name=\"sky color\" default=\"surreal gradient transitioning from deep midnight indigo to luminescent violet and vibrant neon rose\"}. Dominating the background, floating at an impossibly colossal scale like a celestial moon, is a giant translucent pharmaceutical capsule pill emitting a warm, ethereal amber bioluminescent glow. Deadpan, extreme wide-shot composition emphasizing vastness, isolation, and spatial paradox. High contrast chiaroscuro low-key lighting, dreamscape aesthetic, deeply metaphorical, hyper-detailed, 8K resolution, sharply cinematic masterpiece.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495129863_eyn0di_HGGHvNzbQAAW4NL.jpg"
+    },
+    {
+      "id": 104,
+      "title": "Tactile Risograph Studio Poster",
+      "category": "Product Marketing",
+      "description": "A detailed prompt for a flat-lay photograph of a neo-analog risograph poster with a textured paper aesthetic and bold geometric shapes.",
+      "prompt": "A highly detailed, tactile flat-lay photograph of a {argument name=\"poster subject\" default=\"neo-analog advertisement poster for \"RISO RIOT Print Studio.\"\"} The poster embodies an 'imperfect humanism' aesthetic, printed on {argument name=\"paper type\" default=\"heavy, rough-textured cream-colored recycled paper with visible fiber grain\"}, lying flat on a worn wooden studio table under soft, natural window light. The composition features a vibrant, slightly misregistered risograph print using limited colors: fluorescent pink, school bus yellow, and electric blue. The artwork consists of bold, abstract, overlapping geometric shapes and forms, showing deliberate ink bleed and slight offset misalignments where colors meet, creating a raw, hands-on feel.\n\nChunky, imperfect hand-drawn typography dominates the layout, reading \"{argument name=\"text content\" default=\"PRINT SOMETHING REAL\"}\" in thick, wobbly letterforms using a smudged black riso ink effect. The studio name \"RISO RIOT Print Studio\" is integrated into the freeform, anti-grid composition using smaller, similarly rough, stamped-style text. The overall design has a spontaneous, naïve quality, featuring visible torn paper collage elements and rough rubber stamp texture overlays. The focus is sharp on the deeply tactile, slightly grainy surface of the paper and the imperfect application of the vibrant, transparent inks.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495138226_bbo3yj_HGGGgtdaEAA9i0H.jpg"
+    },
+    {
+      "id": 105,
+      "title": "Tropical Bohemian Fashion",
+      "category": "Product Marketing",
+      "description": "A comprehensive JSON prompt for a sunlit tropical fashion portrait, including detailed styling, composition, and technical camera settings.",
+      "prompt": "{\n  \"prompt\": \"A sunlit {argument name=\"setting\" default=\"tropical fashion portrait\"} of a young woman standing in front of a {argument name=\"background\" default=\"tall bamboo fence\"}, looking down with a soft smile. She has long wavy blonde hair with a large pink lily flower tucked behind one ear. She is wearing a {argument name=\"outfit\" default=\"colorful pastel floral bandeau top, flowing white drawstring skirt\"}, layered shell and resin bangles, delicate necklaces, rings, and dangling earrings. She carries a small round handbag with a large blue flower design. Warm natural sunlight, soft shadows, subtle lens flare, beach club ambiance, bohemian island style, candid editorial photography, highly detailed, natural skin texture, relaxed vacation mood.\",\n  \"style\": {\n    \"genre\": \"editorial fashion photography\",\n    \"mood\": \"dreamy, carefree, tropical, bohemian\"\n  }\n}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582158134_0j3vku_HGHNYIabEAAFs95.jpg"
+    },
+    {
+      "id": 106,
+      "title": "Studio Legwear Photography",
+      "category": "Product Marketing",
+      "description": "A complex studio photography prompt for capturing realistic legwear textures and a minimal aesthetic.",
+      "prompt": "An elegant lady is sitting on the ground holding a cat wearing sheer pantyhose and high heels, minimal studio style. { \"scene\": { \"setting\": \"minimal studio photoshoot\", \"background\": \"clean seamless white backdrop with smooth gradient, high-key studio environment with no distractions\", \"lighting\": \"soft diffused studio lighting with even illumination, subtle shadows under subject for depth, high realism with balanced highlights\" }, \"subject\": { \"type\": \"female\", \"pose\": \"seated on floor with legs extended and slightly bent, body angled to the side while holding a cat close to chest, relaxed yet stylized posture\", \"expression\": \"soft slightly dramatic expression with parted lips and upward gaze\", \"face\": \"Use uploaded reference image, keep identity exact, natural facial proportions, realistic skin texture with subtle imperfections\", \"hair\": \"Use uploaded reference image, keep identity exact, voluminous styled hair with headband, exact same hair color preserved\", \"eyes\": \"Use uploaded reference image, keep identity exact, expressive eyes with soft reflections\", \"skin\": \"natural skin tone with studio highlights, realistic texture and subtle imperfections\", \"body\": \"natural proportions maintained\" }, \"clothing\": { \"outfit\": \"black off-shoulder fitted bodysuit with smooth fabric\", \"legwear\": \"sheer 10D black pantyhose\", \"footwear\": \"black high heels with glossy finish\", \"accessories\": \"black headband, minimal jewelry\" }, \"environment_details\": { \"props\": \"white cat held by subject\", \"textures\": \"smooth studio floor, soft fur texture on cat, glossy shoe reflections, realistic fabric rendering, delicate sheer nylon texture on legs\" }, \"camera\": { \"angle\": \"slightly low front angle emphasizing legs and pose\", \"framing\": \"full body shot with subject centered and negative space around\", \"focus\": \"sharp focus on subject and cat with clean background\", \"lens\": \"50mm lens with natural perspective\" }, \"style\": { \"realism\": \"ultra realistic studio photography\", \"color_tone\": \"neutral tones with strong contrast between black outfit and white background\", \"effects\": \"clean lighting, no filters, natural reflections and shadows\", \"details\": \"high detail textures, crisp edges, realistic lighting falloff, preserved natural imperfections\" } }",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776495125554_w19mem_HGF7kOTa8AAmal1.jpg"
+    },
+    {
+      "id": 107,
+      "title": "Explosive Dragon Fruit Juice Photography",
+      "category": "Product Marketing",
+      "description": "A product photography prompt for an explosive dragon fruit juice scene, designed for high clarity and specific color aesthetics.",
+      "prompt": "In mid-air, a {argument name=\"fruit\" default=\"dragon fruit\"} splits explosively, scattering vibrant magenta pulp and tiny black seeds, with a \"{argument name=\"brand\" default=\"Minute Maid Dragon Fruit Juice\"}\" bottle blasting out from the core. Styled as hyperrealistic product photography, Sony A7s clarity, sharp HD. Background is {argument name=\"background color\" default=\"neon pink-magenta\"}.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409691017_11m437_HGCJ3GMaoAAjo-w.jpg"
+    },
+    {
+      "id": 108,
+      "title": "Carpet-Covered Vintage Car Fashion Shoot",
+      "category": "Product Marketing",
+      "description": "A surreal fashion editorial prompt featuring a man leaning out of a vintage car entirely covered in carpet fabric, set in a desert landscape.",
+      "prompt": "ultra realistic cinematic fashion editorial photo recreating the exact composition and atmosphere of the reference image while using the attached face photo as the identity of the {argument name=\"gender\" default=\"man\"}, stylish {argument name=\"gender\" default=\"man\"} leaning out of the driver side window of a {argument name=\"vehicle\" default=\"vintage car\"} that is fully covered in a traditional patterned carpet fabric including the roof and interior, relaxed confident posture with one arm resting on the car door while the other arm extends toward the camera holding a small white flower creating strong foreground perspective, calm confident expression looking directly toward the camera through narrow black sunglasses, natural skin texture and realistic facial proportions from the attached face image, outfit must match the reference style exactly: black oversized blazer worn without a tie creating a minimalist modern fashion aesthetic, slightly wet textured hair giving a cinematic moody look, the car parked in an {argument name=\"setting\" default=\"open desert landscape\"} with sand and distant hills under a cloudy dramatic sky, carpet texture clearly visible across the car body and interior seats creating a surreal artistic fashion campaign look, shallow depth of field with the flower in the foreground slightly closer to the lens, cinematic editorial lighting with soft natural daylight and subtle shadows, high dynamic range, 35mm fashion photography lens perspective, ultra photorealistic, extremely detailed textures on carpet fabric, skin, clothing and metal surfaces, balanced fashion campaign composition, luxury editorial photography style, 8k ultra detailed realism",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409688327_wem0np_HGBfLDea8AEidnD.jpg"
+    },
+    {
+      "id": 109,
+      "title": "Urban Luxury Streetwear Portrait",
+      "category": "Product Marketing",
+      "description": "A highly detailed prompt for a monochromatic, high-contrast streetwear editorial photograph featuring a man in a commercial plaza with a luxury SUV.",
+      "prompt": "A confident {argument name=\"subject\" default=\"young adult male\"} stands perfectly centered facing the camera, dressed in a {argument name=\"jacket\" default=\"dark bomber jacket\"} over a light t-shirt and light trousers, his eyes completely concealed by thick dark sunglasses above a neutral, closed mouth. His strikingly textured quiff, with short clipper-faded sides transitioning to a two-to-three-inch top pushed back and slightly to the right, features straight to slightly wavy natural sectioning held by matte clay, revealing slight front unevenness and delicate natural flyaways catching the light against the dark background. Deliberately posed, his right hand is casually tucked into his trouser pocket, while his left arm bends at the elbow, raising his hand to mid-torso with the wrist turned outward to prominently display a {argument name=\"accessory\" default=\"luxury dark chronograph watch\"}, his fingers softly curled inward against his jacket with the thumb resting lightly along the top edge of the curled index finger. He stands in a pristine outdoor commercial plaza defined by a floor of light gray concrete slabs intersected by dark linear expansion joints. In the left midground, a dominant, glossy black Mercedes-Benz G-Wagon SUV commands the space, showcasing a distinctive rectangular grille, a carbon fiber hood scoop, and a glowing round headlight with a halo DRL. Extending into the deep background on the top left is a modern architectural facade of perfectly smooth, dark gray glass and vertical metal fins deeply reflecting the surrounding environment, while to the right, a pristine wide-tiered concrete staircase ascends, bordered by a minimalistic metal handrail casting diagonal shadows. The entirely monochromatic, high-contrast black and white scene exudes a dramatic, polished urban luxury mood, illuminated by an intensely bright, highly directional natural sunlight striking from a 45-degree angle on the right. This hard light sculpts brilliant specular highlights onto the right side of the man's face, the bright concrete ground, and the glossy black paint of the car's hood and fenders, while simultaneously casting medium-length, deep black shadows with harsh, defined edges onto the ground to his left, across the left side of his face and jacket, and deep within the vehicle's grille. Captured as a realistic, tack-sharp digital streetwear editorial photograph from a straight-on perspective, the image utilizes a 35mm or 50mm lens at f/8 and 1/1000s shutter speed with ISO 100 to achieve a deep depth of field that seamlessly keeps the subject, vehicle, and architecture in perfect focus, enhanced through stark post-processing that crushes blacks, boosts whites, and aggressively elevates clarity, all seamlessly framed in a 4:5 aspect ratio.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776409688272_m1v8yc_HGAyBnoXgAA0J_9.jpg"
+    },
+    {
+      "id": 110,
+      "title": "Luxury Chronograph Macro Design",
+      "category": "E-commerce Main Image",
+      "description": "A high-end macro photography prompt for a luxury watch focusing on movement details and material textures.",
+      "prompt": "\"{argument name=\"subject\" default=\"Chronograph\"} with {argument name=\"strap\" default=\"leather strap\"}. Studio macro, overhead spotlight, escapement close-up. {argument name=\"background\" default=\"Dark matte background\"}. Shallow depth of field. Photorealistic.\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776137524476_wesjcj_HFq3eagWsAAkWJk.jpg"
+    },
+    {
+      "id": 111,
+      "title": "Citrus Product Photography",
+      "category": "E-commerce Main Image",
+      "description": "A vibrant product photography prompt for a skincare bottle featuring citrus elements, creamy foam, and sunny lighting.",
+      "prompt": "A {argument name=\\\"bottle color\\\" default=\\\"bright yellow-orange\\\"} bottle with a white pump stands on a matte podium, surrounded by thick creamy foam and {argument name=\\\"particles\\\" default=\\\"citrus zest particles\\\"}. The background is a gradient of sunny yellow with fresh bubble details. The label highlights organic citrus extracts and energizing freshness. {argument name=\\\"accents\\\" default=\\\"Lemon and orange slices\\\"} accentuate the vibrant appeal.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776129403711_vljrt7_HFg0BlKbQAI8AdE.jpg"
+    },
+    {
+      "id": 112,
+      "title": "Editorial Macro Mug Design",
+      "category": "E-commerce Main Image",
+      "description": "A clean, photorealistic product design prompt for a ceramic mug with macro photography details and rising steam.",
+      "prompt": "{argument name=\"product\" default=\"Ceramic mug\"}, side lit, {argument name=\"atmosphere\" default=\"steam rising\"}, {argument name=\"surface\" default=\"dark linen surface\"}, editorial macro, no text, photorealistic",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776129410980_8ax8e0_HFgkTG-XcAA3SxH.jpg"
+    },
+    {
+      "id": 113,
+      "title": "Skincare product advertisement with watermelon and bubbles",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for generating a vibrant, ultra-realistic skincare product advertisement featuring a pink pump bottle, watermelon slices, and floating soap bubbles against a split pastel gradient background.",
+      "prompt": "A vibrant premium skincare product advertisement featuring a glossy pink pump bottle placed at the center inside a round pastel pink bowl filled with rich white foam bubbles. Surrounding the bottle are fresh juicy watermelon slices arranged symmetrically, with visible texture and seeds. The background is a clean split-color pastel gradient soft pink on one side and mint green on the other creating a fresh summer aesthetic. \n\nTransparent floating soap bubbles fill the air, reflecting light with subtle rainbow highlights. Soft studio lighting with high-key brightness, smooth shadows, and glossy reflections on the bottle surface. Ultra-realistic textures, detailed foam, fresh fruit moisture, commercial advertising style, cinematic composition, sharp focus, 8k resolution, depth of field, clean minimal setup, vibrant color grading.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776096297756_qyb2nv_HFd3japa8AAyeGh.jpg"
+    },
+    {
+      "id": 114,
+      "title": "Knolling Style Flat-Lay Prompt with Labeled Disassembled Parts",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for Nano Banana Pro designed to turn any object (based on a reference image) into an ultra-realistic 8K knolling-style flat-lay image. The prompt requires the object to be disassembled into 8-12 labeled components arranged in a precise grid, emphasizing technical editorial aesthetic, flawless alignment, and authentic material rendering.",
+      "prompt": "Ultra-realistic 8K overhead product photograph in precise knolling composition, straight top-down 90-degree view of the object from the provided reference image completely taken apart into {argument name=\"number of components\" default=\"8 to 12\"} essential components, each piece arranged with exact spacing in a disciplined grid or balanced radial layout on a minimalist matte gray or natural wood tabletop, flawless alignment, zero overlap, no unrelated props, soft diffused multi-light setup with gentle controlled shadows, neutral true-to-life color, edge-to-edge sharpness, highly authentic material rendering including brushed metal, molded plastic, rubberized grips, exposed circuit boards, screws and small hardware, every component outlined with a thin white rectangular frame and paired with a concise English sans-serif label placed adjacent to the part without obscuring it, annotations crisp, readable, understated, technical editorial aesthetic, no watermark, no logo, no clutter",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775717435456_hh6879_HFaByLkXAAAcpEf.jpg"
+    },
+    {
+      "id": 115,
+      "title": "High-Quality Photo of Elegant Chinese Woman in Luxury Car",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for generating a high-quality commercial photograph featuring an elegant, young Chinese woman with a refined appearance, seated in the driver's seat of a silver-gray luxury sedan. The prompt specifies her attire, pose, the car's interior, and the setting of a brightly lit, minimalist car showroom, emphasizing balanced composition and rich detail.",
+      "prompt": "A high-quality photographic image featuring an elegant, young Chinese woman with a refined appearance, seated in the driver's seat of a silver-gray luxury sedan.\n\nShe is wearing a {argument name=\"attire\" default=\"pale yellow silk jumpsuit dress\"} and looking at the camera with a gentle smile.\n\nThe car door is wide open, and her slender legs are extended outside, wearing a pair of {argument name=\"shoes\" default=\"exquisite silver strappy high-heeled sandals\"}.\n\nThe car interior shows a contrast of bright orange and deep black, equipped with a modern digital dashboard and steering wheel.\n\nThe background is a brightly lit, minimalist car showroom with uniform and soft lighting, creating a high-end and modern commercial photography atmosphere.\n\nThe overall composition is balanced, the colors are bright, the details are rich, and it is full of realism.",
+      "languages": [
+        "zh"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775458537201_xs5hic_HFIWvpQbwAA_DT2.jpg"
+    },
+    {
+      "id": 116,
+      "title": "Luxury Coffee Branding Product Photography",
+      "category": "E-commerce Main Image",
+      "description": "A prompt idea for Nano Banana Pro to generate editorial product photography for luxury artisan coffee packaging, specifying materials (kraft paper, embossed gold), lighting (warm amber studio light), and design elements (minimal, elegant serif typography).",
+      "prompt": "\"Luxury artisan coffee packaging, kraft paper bag with embossed gold lettering, dark roast beans in foreground, warm amber studio lighting, premium minimal brand identity, elegant serif typography, editorial product photography\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775458534122_qlqf3r_HFG0WcOW0AA4QCL.jpg"
+    },
+    {
+      "id": 117,
+      "title": "Luxury Snow Tire Image Generation",
+      "category": "E-commerce Main Image",
+      "description": "A prompt for the Nano Banana Pro image generator to create a highly detailed, high-budget image of a snow tire, emphasizing a luxurious and expensive atmosphere.",
+      "prompt": "\"a snow tire in a super luxury and high-budget atmosphere\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775371387670_h8e68i_HEuURsCa4AAHLfM.jpg"
+    },
+    {
+      "id": 118,
+      "title": "Mecha Girl figure concept generated by Nano Banana Pro",
+      "category": "E-commerce Main Image",
+      "description": "A user shares a generated image of a 'KNIGHT MECHA GIRL' figure concept (No.203 Umbra Directive, 1/7 scale), noting that the image was created using Nano Banana Pro.",
+      "prompt": "KNIGHT MECHA GIRL\nNo.203 Umbra Directive\n\n1/7 scale figure",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775371386104_z7zprr_HFDrTMXasAAYKSj.jpg"
+    },
+    {
+      "id": 119,
+      "title": "Macro Product Photography of Jewelry Worn by a Model",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for generating a macro-style, high-resolution product photograph of jewelry (like a ring or earrings) worn by a softly blurred female model. The focus is critically sharp on the jewelry, using warm golden hour lighting against a luxury background texture.",
+      "prompt": "A macro-style, high-resolution product photograph focused with uncompromising precision on the tactile depth and intricate craftsmanship of the subject ({argument name=\"subject\" default=\"the detailed jewelry item, e.g., an ornate ring or filigree earrings\"}). The subject is centrally placed and prominently displayed, with every facet, metal texture, and gem clearly defined by sharp, precise light. While the subject is worn by an elegant female model, her features, skin, and hands are softly blurred and rendered secondary, acting only as a tactile context for the subject. A segment of the model's hand with stacked rings (which are part of the collection and softly in focus) may be visible near the subject, but strictly as a framing element and human scale reference, not a primary focus. Bathed in warm, directional golden hour light, the subject sparkles with a brilliant fire against a deeply blurred, indistinct, warm-toned luxury texture (like rich silk or polished wood) in the background. Critical sharpness is reserved exclusively for the subject.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775284626710_mpeb8i_HE82kVpaAAAX-xt.jpg"
+    },
+    {
+      "id": 120,
+      "title": "Exploded Tilt View Sandwich Product Photography",
+      "category": "E-commerce Main Image",
+      "description": "A prompt for Nano Banana 2 to generate high-end commercial product photography of a sandwich in an 'exploded tilt view,' floating mid-air with realistic sauce dripping. The scene includes flying ingredients and a cinematic bright kitchen gradient background, emphasizing a fresh, healthy ad look.",
+      "prompt": "\"High-end commercial product photography of a ({argument name=\"product type\" default=\"sandwich\"}) labeled “({argument name=\"product name\" default=\"Fresh Stack Club\"})”, floating mid-air in a layered ({argument name=\"view style\" default=\"exploded tilt view\"}), vibrant (multi-layer textures) with sauce dripping realistically. Surrounded by flying (lettuce, tomato, bread crumbs). Background features a cinematic (bright kitchen gradient) with soft sunlight rays and depth blur for a fresh, healthy ad look\"",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775198508391_ljxugt_HE7mJ3ZXwAApDqb.jpg"
+    },
+    {
+      "id": 121,
+      "title": "Ultra-Realistic Cinematic Honey Product Shot",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for Gemini Nano Banana 2 to generate an ultra-realistic cinematic product shot of a premium honey jar. The scene is a countryside field at late afternoon, focusing on macro details like the jar's texture, a hovering honeybee, and warm sunlight filtering through wheat stalks, creating a luxury advertising mood.",
+      "prompt": "Ultra-realistic cinematic product shot of a premium honey jar placed inside a shallow wooden hollow surrounded by tall wild wheat and tiny yellow meadow flowers, captured from an intimate low-angle macro perspective with slight cinematic depth, transparent glass jar filled with luminous deep golden honey, topped with a satin bronze metallic lid and a narrow cream seal strip crossing vertically over the cap, minimal luxury label reading “{argument name=\"brand name\" default=\"HUNSET\"}”, jar lightly touched by thin climbing ivy strands for a refined organic detail, one realistic honeybee hovering near the front glass surface while another rests on a wheat stem behind the jar, environment set in a quiet countryside field during late afternoon, warm sunlight filtering through wheat stalks from behind creating glowing translucency inside the honey and soft halo edges around the jar, foreground with blurred wheat tips and soft natural bokeh, distant background fading into creamy green and amber tones, shallow depth of field with extreme sharpness on jar textures, visible honey thickness, subtle glass reflections, detailed plant fibers and pollen particles in air, cinematic luxury advertising mood, shot on 90mm macro lens, f/2.2, ultra-detailed natural textures, premium organic brand campaign style, 8k resolution, no text, no watermark.",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775198506030_qphdj1_HE5zSc2bwAAOuUn.jpg"
+    },
+    {
+      "id": 122,
+      "title": "Ultra-realistic Fragrance Product Shot",
+      "category": "E-commerce Main Image",
+      "description": "A prompt for generating an ultra-realistic, macro-angled product shot of a perfume bottle (Forest Essence Elixir) resting on deep green moss in a forest setting, focusing on condensation, material textures, and soft morning mist.",
+      "prompt": "Ultra-realistic premium fragrance product shot of a perfume bottle ({argument name=\"fragrance name\" default=\"Forest Essence Elixir\"}), positioned at a (low macro angled shot) resting diagonally on lush (deep green moss surface in a forest setting), cylindrical design with a transparent glass center revealing green-tinted liquid, textured (matte black base) and brushed (metallic silver cap) with visible condensation droplets, surrounded by dense (forest foliage and pine branches) softly framing the scene, subtle (morning mist",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775112275436_y9z8hz_HE01ExdaQAAWg0_.jpg"
+    },
+    {
+      "id": 123,
+      "title": "Ultra-Realistic Forest Essence Elixir Perfume Product Shot",
+      "category": "E-commerce Main Image",
+      "description": "A detailed prompt for generating an ultra-realistic, low macro angled product shot of a perfume bottle named 'Forest Essence Elixir', resting on deep green moss, surrounded by forest foliage, emphasizing texture, condensation, and subtle morning mist.",
+      "prompt": "Ultra-realistic premium fragrance product shot of a perfume bottle (Forest Essence Elixir), positioned at a (low macro angled shot) resting diagonally on lush (deep green moss surface in a forest setting), cylindrical design with a transparent glass center revealing green-tinted liquid, textured (matte black base) and brushed (metallic silver cap) with visible condensation droplets, surrounded by dense (forest foliage and pine branches) softly framing the scene, subtle (morning mist",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": false,
+      "previewUrl": "https://cms-assets.youmind.com/media/1775112282163_at75yk_HE0YJV1bUAAo5_E.jpg"
+    },
+    {
+      "id": 124,
+      "title": "King Salmon vs Grizzly Bear Battle",
+      "category": "Game Asset",
+      "description": "An action-oriented prompt for Nano Banana Pro depicting a king salmon facing off against a grizzly bear.",
+      "prompt": "{argument name=\"subject one\" default=\"king salmon\"} VS. {argument name=\"subject two\" default=\"grizzly\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668960439_7jrcoe_HGAfaUYaIAAYk4p.jpg"
+    },
+    {
+      "id": 125,
+      "title": "Penguins vs Coconut Tree Battle",
+      "category": "Game Asset",
+      "description": "A whimsical prompt for generating an image of a confrontation between penguins and a coconut tree using Nano Banana Pro.",
+      "prompt": "{argument name=\"subject one\" default=\"penguins\"} VS. {argument name=\"subject two\" default=\"coconut tree\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668963784_izji07_HGAdmDtaEAAndr7.jpg"
+    },
+    {
+      "id": 126,
+      "title": "Samurai vs Oviraptors",
+      "category": "Game Asset",
+      "description": "A direct image generation prompt for a battle scene between a samurai and Oviraptors dinosaurs.",
+      "prompt": "{argument name=\"protagonist\" default=\"samurai\"} VS. {argument name=\"antagonist\" default=\"Oviraptors\"}",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776668966542_meuhdk_HGAcwa3bMAAOSqW.jpg"
+    },
+    {
+      "id": 127,
+      "title": "Mushroom Stone Texture Replacement",
+      "category": "Game Asset",
+      "description": "An image-to-image prompt to replace a wood texture with a mossy stone texture on a beer mug.",
+      "prompt": "replace the {argument name=\"original texture\" default=\"wood texture on the beer mug and it's handle\"} with the {argument name=\"new texture\" default=\"mossy stone texture @moss with little mushrooms growing on the surface @moss\"} including Bump mapping",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582153339_e7xujk_HGMIkufawAAFK5I.jpg"
+    },
+    {
+      "id": 128,
+      "title": "Jade Texture Application",
+      "category": "Game Asset",
+      "description": "A specific editing prompt to replace a wood texture with a jade stone texture using bump mapping.",
+      "prompt": "replace the {argument name=\"original texture\" default=\"wood texture\"} on the beer mug and it's handle with the {argument name=\"target texture\" default=\"jade stone texture @jade\"} including Bump mapping",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582158209_87aeek_HGMIZ-kbgAAqZV6.jpg"
+    },
+    {
+      "id": 129,
+      "title": "Jade Stone Cube Texture",
+      "category": "Game Asset",
+      "description": "A technical prompt to apply a polished jade stone texture with bump mapping onto a 3D cube.",
+      "prompt": "texture of {argument name=\"material\" default=\"dark green polished jade stone\"} on a {argument name=\"object\" default=\"3d cube\"} with bumpmapping",
+      "languages": [
+        "en"
+      ],
+      "featured": false,
+      "raycast": true,
+      "previewUrl": "https://cms-assets.youmind.com/media/1776582154206_9p47v8_HGMIJNfawAA5qfv.jpg"
+    }
+  ]
+}

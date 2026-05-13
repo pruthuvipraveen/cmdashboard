@@ -1,0 +1,10 @@
+Facebook Daily Processing completed at 9:08 AM.
+
+Processed 1 post (text-only). Content ready for posting.
+
+Details:
+- OpenClaw gateway unavailable (404). Used OpenAI GPT‑4o.
+- Image generation skipped (text-only mode).
+- Source row deleted, output written to 'The Triple Thread - Ready to Post' sheet.
+
+All unprocessed posts have been handled.

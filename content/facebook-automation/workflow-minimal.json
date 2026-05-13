@@ -1,0 +1,184 @@
+{
+  "name": "Facebook - MINIMAL WORKING",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            { "field": "minutes", "minutesInterval": 30 }
+          ]
+        }
+      },
+      "id": "trigger",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "documentId": "18miG_5lxbdhiMsdHmtOpNcofs7_pf1uH56XDZL5Aufk",
+        "sheetName": "Sheet1",
+        "operation": "read",
+        "range": "A:J"
+      },
+      "id": "sheets-read",
+      "name": "Get Posts",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [450, 300],
+      "credentials": {
+        "googleSheetsApi": {
+          "id": "google-sheets-service-account",
+          "name": "Google Sheets Service Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "cond1",
+              "leftValue": "={{ $json.Published }}",
+              "rightValue": "NO",
+              "operator": { "type": "string", "operation": "equals" }
+            }
+          ]
+        }
+      },
+      "id": "if-published",
+      "name": "Is Unpublished?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [650, 300]
+    },
+    {
+      "parameters": { "batchSize": 1 },
+      "id": "split",
+      "name": "One by One",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [850, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "conditions": [
+            {
+              "id": "img-check",
+              "leftValue": "={{ $json.ImagePath }}",
+              "rightValue": "=empty",
+              "operator": { "type": "string", "operation": "notEquals" }
+            }
+          ]
+        }
+      },
+      "id": "if-image",
+      "name": "Has Image?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [1050, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v18.0/101075088876343/photos",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "body": {
+          "message": "={{ $json.PostContent }}",
+          "source": "=@{{ $json.ImagePath }}",
+          "access_token": "=EAAeg7ZCNGghUBQjZBadikSPiJCJgicGGiyXGeKYIo6aaBnKlTnUyEuMktPEPokW0ZCi9oeZAGq0EtfymSXaKG7GQmC3mZAkNNMpfCdXwQvbYy1YZClvVl2KlCdQJCg5PLNETc7J06SHFb5zeAcUWutxeSK7BOmjTWwCZBW5QEDuwjrRSEjPmYV43fSA1ZBoNC0UWse4WN0TvPV8WJEZBtBY3Im0l9aZC4ng1Jd8fBx0vtGQsr7c4X5"
+        }
+      },
+      "id": "fb-image",
+      "name": "Post Image",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1250, 200]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v18.0/101075088876343/feed",
+        "sendBody": true,
+        "contentType": "json",
+        "body": {
+          "message": "={{ $json.PostContent }}",
+          "access_token": "=EAAeg7ZCNGghUBQjZBadikSPiJCJgicGGiyXGeKYIo6aaBnKlTnUyEuMktPEPokW0ZCi9oeZAGq0EtfymSXaKG7GQmC3mZAkNNMpfCdXwQvbYy1YZClvVl2KlCdQJCg5PLNETc7J06SHFb5zeAcUWutxeSK7BOmjTWwCZBW5QEDuwjrRSEjPmYV43fSA1ZBoNC0UWse4WN0TvPV8WJEZBtBY3Im0l9aZC4ng1Jd8fBx0vtGQsr7c4X5"
+        }
+      },
+      "id": "fb-text",
+      "name": "Post Text",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1250, 400]
+    },
+    {
+      "parameters": {
+        "documentId": "18miG_5lxbdhiMsdHmtOpNcofs7_pf1uH56XDZL5Aufk",
+        "sheetName": "Sheet1",
+        "operation": "update",
+        "columnToMatchOn": "PostID",
+        "valueToMatchOn": "={{ $json.PostID }}",
+        "fieldsUi": {
+          "fieldValues": [
+            { "fieldId": "Published", "fieldValue": "YES" },
+            { "fieldId": "PublishedAt", "fieldValue": "={{ $now }}" },
+            { "fieldId": "FacebookPostID", "fieldValue": "={{ $json.id || 'error' }}" }
+          ]
+        }
+      },
+      "id": "sheets-update",
+      "name": "Mark Published",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4,
+      "position": [1450, 300],
+      "credentials": {
+        "googleSheetsApi": {
+          "id": "google-sheets-service-account",
+          "name": "Google Sheets Service Account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "webhookUri": "=https://discord.com/api/webhooks/1468974832061382719/MfKLhuWIm9DX19won6wDj5nqayqVUz52ntucDJgFNcjWI5invePHXsvwLRffEzX5E1Lt",
+        "content": "=✅ Posted: {{ $json.PostID }} to FB"
+      },
+      "id": "discord",
+      "name": "Notify Discord",
+      "type": "n8n-nodes-base.discord",
+      "typeVersion": 1,
+      "position": [1650, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger": { "main": [[{ "node": "Get Posts", "type": "main", "index": 0 }]] },
+    "Get Posts": { "main": [[{ "node": "Is Unpublished?", "type": "main", "index": 0 }]] },
+    "Is Unpublished?": { 
+      "main": [
+        [{ "node": "One by One", "type": "main", "index": 0 }],
+        []
+      ]
+    },
+    "One by One": { "main": [[{ "node": "Has Image?", "type": "main", "index": 0 }]] },
+    "Has Image?": {
+      "main": [
+        [{ "node": "Post Image", "type": "main", "index": 0 }],
+        [{ "node": "Post Text", "type": "main", "index": 0 }]
+      ]
+    },
+    "Post Image": { "main": [[{ "node": "Mark Published", "type": "main", "index": 0 }]] },
+    "Post Text": { "main": [[{ "node": "Mark Published", "type": "main", "index": 0 }]] },
+    "Mark Published": { "main": [[{ "node": "Notify Discord", "type": "main", "index": 0 }]] }
+  },
+  "settings": { 
+    "timezone": "Asia/Colombo",
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [],
+  "active": false
+}
