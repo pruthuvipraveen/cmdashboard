@@ -39,3 +39,27 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude-flow / ruflo artifacts
+.claude/logs/
+.claude/memory/
+.claude/swarm/
+.swarm/
+.hive-mind/
+
+# drizzle
+drizzle/
+*.sqlite
+*.db
+
+# editors / IDEs
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+
+# logs
+*.log
+logs/
